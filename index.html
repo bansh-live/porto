@@ -1,0 +1,4312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo Law Firm 2 | Porto</title>
+  <meta name="description"
+    content="Porto Law Firm — Attorneys At Law Located In Los Angeles, Ca. More Than 50 Years Combined Experience Serving Businesses." />
+
+  <!-- Google Fonts: Lora (Headings/Secondary) & Poppins (Body/UI) — Exact Porto Law Firm 2 pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5.3.3 CSS (Matches Porto 13.1.0 framework) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous" />
+
+  <!-- Font Awesome 6.5.1 Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"
+    crossorigin="anonymous" />
+
+  <style>
+    /* =========================================================================
+       PORTO LAW FIRM 2 — EXACT SKIN & DESIGN TOKENS (v13.1.0)
+       Primary: #ad9263 | Dark: #212529 | Default Body: #777 | Grey-100: #f4f4f4
+    ========================================================================= */
+    :root {
+      --primary: #ad9263;
+      --primary-100: #a28655;
+      --primary-200: #997f51;
+      --primary-300: #91784c;
+      --primary--100: #b69e74;
+      --primary-rgba-10: rgba(173, 146, 99, 0.1);
+      --primary-rgba-20: rgba(173, 146, 99, 0.2);
+      --dark: #212529;
+      --dark-100: #16181b;
+      --dark-200: #101214;
+      --dark-footer: #1c2023;
+      --default: #777777;
+      --light: #ffffff;
+      --grey: #969696;
+      --grey-100: #f4f4f4;
+      --grey-200: #eaeaea;
+      --grey-300: #e5e5e5;
+      --grey-400: #e0e0e0;
+      --grey-500: #dbdbdb;
+      --border-radius: 4px;
+      --shadow-1: 0px 0px 31px -5px rgba(0, 0, 0, 0.14);
+      --shadow-2: 0px 8px 31px -5px rgba(0, 0, 0, 0.07);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--default);
+      background-color: #a8944d5e;
+      font-size: 14px;
+      line-height: 1.85;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .font-serif {
+      font-family: 'Lora', Georgia, serif;
+      color: var(--dark);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Utility Classes Matching Porto */
+    .text-color-primary {
+      color: var(--primary) !important;
+    }
+
+    .text-color-dark {
+      color: var(--dark) !important;
+    }
+
+    .text-color-light {
+      color: var(--light) !important;
+    }
+
+    .text-color-default {
+      color: var(--default) !important;
+    }
+
+    .bg-color-primary {
+      background-color: var(--primary) !important;
+    }
+
+    .bg-color-grey {
+      background-color: var(--grey-100) !important;
+    }
+
+    .bg-color-dark {
+      background-color: var(--dark) !important;
+    }
+
+    .custom-font-secondary {
+      font-family: 'Lora', Georgia, serif !important;
+    }
+
+    .custom-box-shadow-1 {
+      box-shadow: var(--shadow-1) !important;
+    }
+
+    .custom-box-shadow-2 {
+      box-shadow: var(--shadow-2) !important;
+    }
+
+    .section-eyebrow {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--default);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .section-eyebrow.primary {
+      color: var(--primary);
+    }
+
+    .section-eyebrow.light {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .section-heading {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.9rem, 2.8vw, 2.55rem);
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--dark);
+      margin-bottom: 1.15rem;
+    }
+
+    /* Exact Porto Buttons */
+    .btn-porto-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      background-color: var(--primary);
+      border: 2px solid var(--primary);
+      color: #ffffff !important;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 0.9rem 2rem;
+      border-radius: 0;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      line-height: 1;
+    }
+
+    .btn-porto-primary:hover,
+    .btn-porto-primary:focus {
+      background-color: var(--primary-100);
+      border-color: var(--primary-100);
+      color: #ffffff !important;
+      transform: translateY(-1px);
+    }
+
+    .btn-porto-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      background-color: transparent;
+      border: 2px solid #ffffff;
+      color: #ffffff !important;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 0.9rem 2.15rem;
+      border-radius: 0;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      line-height: 1;
+    }
+
+    .btn-porto-outline-light:hover {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff !important;
+    }
+
+    .btn-porto-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      background-color: var(--dark);
+      border: 2px solid var(--dark);
+      color: #ffffff !important;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 0.9rem 2.1rem;
+      border-radius: 0;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      line-height: 1;
+    }
+
+    .btn-porto-dark:hover {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff !important;
+    }
+
+    /* Animated Arrow Read More Link (Matches Porto SVG arrow translate3d) */
+    .custom-read-more-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--primary);
+      cursor: pointer;
+    }
+
+    .custom-read-more-link svg {
+      transition: transform 300ms ease;
+    }
+
+    .custom-read-more-link:hover {
+      color: var(--primary-200);
+    }
+
+    .custom-read-more-link:hover svg,
+    .custom-card-style-1:hover .custom-read-more-link svg,
+    .custom-card-style-2:hover .custom-read-more-link svg,
+    .blog-card:hover .custom-read-more-link svg,
+    .attorney-card:hover .custom-read-more-link svg {
+      transform: translate3d(7px, 0, 0);
+    }
+
+    /* Container Precision */
+    .container-porto {
+      width: 100%;
+      max-width: 1520px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+
+    /* =========================================================================
+       SECTION 01 — HEADER (Top contact strip + sticky navbar + dropdown + search)
+    ========================================================================= */
+    #header {
+      position: relative;
+      z-index: 1030;
+      background-color: var(--light);
+      width: 100%;
+    }
+
+    #header .header-top {
+      background-color: var(--light);
+      border-bottom: 1px solid #ececec;
+      font-size: 0.78rem;
+      color: var(--default);
+      transition: all 0.3s ease;
+    }
+
+    .header-top-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+      gap: 1rem;
+    }
+
+    .header-top-contacts {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .header-top-contacts a,
+    .header-top-contacts span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 500;
+      color: var(--dark);
+      font-size: 0.8rem;
+    }
+
+    .header-top-contacts i {
+      color: var(--primary);
+      font-size: 0.82rem;
+    }
+
+    .header-top-contacts a:hover {
+      color: var(--primary);
+    }
+
+    .header-top-right {
+      display: flex;
+      align-items: stretch;
+      gap: 1.25rem;
+    }
+
+    .header-social-icons {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header-social-icons a {
+      color: var(--dark);
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+    }
+
+    .header-social-icons a:hover {
+      color: var(--primary);
+    }
+
+    .header-top-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--primary);
+      color: #ffffff !important;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 0 1.65rem;
+      min-height: 48px;
+      white-space: nowrap;
+    }
+
+    .header-top-cta:hover {
+      background-color: var(--primary-100);
+    }
+
+    /* Main Navigation Bar */
+    .header-nav-wrapper {
+      background-color: var(--light);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    #header.is-sticky .header-nav-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1030;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.09);
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(8px);
+    }
+
+    #header.is-sticky .header-nav-inner {
+      min-height: 74px;
+    }
+
+    .header-spacer {
+      display: none;
+      height: 92px;
+    }
+
+    #header.is-sticky .header-spacer {
+      display: block;
+    }
+
+    .header-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 92px;
+      transition: min-height 0.25s ease;
+    }
+
+    /* Original Porto Law Firm Logo Recreation */
+    .porto-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .porto-logo-mark {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
+    .porto-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .porto-logo-brand {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      color: var(--dark);
+      line-height: 1;
+    }
+
+    .porto-logo-sub {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      color: var(--primary);
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    .porto-logo.light .porto-logo-brand {
+      color: #ffffff;
+    }
+
+    /* Desktop Main Nav */
+    .header-nav-main {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .header-nav-list {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header-nav-list>li {
+      position: relative;
+    }
+
+    .header-nav-list>li>a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--dark);
+      padding: 1.15rem 1.08rem;
+      position: relative;
+      white-space: nowrap;
+    }
+
+    .header-nav-list>li>a::after {
+      content: '';
+      position: absolute;
+      bottom: 0.85rem;
+      left: 1.08rem;
+      right: 1.08rem;
+      height: 2px;
+      background-color: var(--primary);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.25s ease;
+    }
+
+    .header-nav-list>li>a:hover,
+    .header-nav-list>li>a.active {
+      color: var(--primary);
+    }
+
+    .header-nav-list>li>a.active::after,
+    .header-nav-list>li:hover>a::after {
+      transform: scaleX(1);
+    }
+
+    .header-nav-list>li>a .caret-icon {
+      font-size: 0.65rem;
+      transition: transform 0.2s ease;
+    }
+
+    .header-nav-list>li.has-dropdown:hover>a .caret-icon {
+      transform: rotate(180deg);
+    }
+
+    /* Practice Areas Dropdown Menu (5 submenu items) */
+    .nav-dropdown-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 240px;
+      background-color: var(--light);
+      border-top: 3px solid var(--primary);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+      list-style: none;
+      margin: 0;
+      padding: 0.6rem 0;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.22s ease;
+      z-index: 1050;
+    }
+
+    .has-dropdown:hover>.nav-dropdown-menu,
+    .has-dropdown.open>.nav-dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .nav-dropdown-menu li a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.62rem 1.4rem;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: #555;
+      border-bottom: 1px solid #f4f4f4;
+    }
+
+    .nav-dropdown-menu li:last-child a {
+      border-bottom: 0;
+    }
+
+    .nav-dropdown-menu li a:hover {
+      background-color: #f8f8f8;
+      color: var(--primary);
+      padding-left: 1.65rem;
+    }
+
+    /* Header Search Button & Dropdown */
+    .header-search-wrap {
+      position: relative;
+      margin-left: 0.65rem;
+      padding-left: 0.85rem;
+      border-left: 1px solid #e6e6e6;
+    }
+
+    .header-search-btn {
+      background: transparent;
+      border: 0;
+      color: var(--dark);
+      font-size: 0.95rem;
+      padding: 0.45rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.2s ease;
+    }
+
+    .header-search-btn:hover {
+      color: var(--primary);
+    }
+
+    .header-search-box {
+      position: absolute;
+      top: calc(100% + 14px);
+      right: 0;
+      width: 310px;
+      background-color: var(--light);
+      padding: 0.85rem;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
+      border-top: 3px solid var(--primary);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: all 0.22s ease;
+      z-index: 1060;
+    }
+
+    .header-search-box.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .search-input-group {
+      display: flex;
+      border: 1px solid var(--grey-400);
+      background-color: var(--grey-100);
+    }
+
+    .search-input-group input {
+      border: 0;
+      background: transparent;
+      padding: 0.55rem 0.85rem;
+      font-size: 0.84rem;
+      width: 100%;
+      color: var(--dark);
+      outline: none;
+    }
+
+    .search-input-group button {
+      border: 0;
+      background: var(--primary);
+      color: #fff;
+      padding: 0 0.9rem;
+      cursor: pointer;
+    }
+
+    .search-results-list {
+      margin-top: 0.55rem;
+      max-height: 220px;
+      overflow-y: auto;
+      display: none;
+    }
+
+    .search-results-list.has-results {
+      display: block;
+    }
+
+    .search-result-item {
+      display: block;
+      padding: 0.45rem 0.5rem;
+      font-size: 0.8rem;
+      border-bottom: 1px solid #f0f0f0;
+      color: var(--dark);
+    }
+
+    .search-result-item:hover {
+      background-color: var(--grey-100);
+      color: var(--primary);
+    }
+
+    .search-result-item small {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    /* Mobile Hamburger Button */
+    .mobile-menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--grey-400);
+      background-color: var(--primary);
+      color: #fff;
+      font-size: 1.05rem;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+
+    /* Mobile Drawer */
+    .mobile-nav-drawer {
+      display: none;
+      background-color: var(--light);
+      border-top: 1px solid #ececec;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+      padding: 0.75rem 0 1.25rem;
+    }
+
+    .mobile-nav-drawer.open {
+      display: block;
+    }
+
+    .mobile-nav-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .mobile-nav-list>li {
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .mobile-nav-list>li>a,
+    .mobile-sub-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.82rem 1rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--dark);
+      width: 100%;
+      background: transparent;
+      border: 0;
+      text-align: left;
+    }
+
+    .mobile-nav-list>li>a:hover,
+    .mobile-sub-toggle:hover {
+      color: var(--primary);
+    }
+
+    .mobile-submenu {
+      display: none;
+      list-style: none;
+      padding: 0 0 0.5rem 1.5rem;
+      margin: 0;
+      background-color: #fafafa;
+    }
+
+    .mobile-submenu.open {
+      display: block;
+    }
+
+    .mobile-submenu li a {
+      display: block;
+      padding: 0.55rem 0.75rem;
+      font-size: 0.84rem;
+      color: #555;
+      border-bottom: 1px solid #efefef;
+    }
+
+    .mobile-submenu li:last-child a {
+      border-bottom: 0;
+    }
+
+    .mobile-submenu li a:hover {
+      color: var(--primary);
+    }
+
+    /* =========================================================================
+       SECTION 02 — HERO SLIDER
+    ========================================================================= */
+    .hero-slider-section {
+      position: relative;
+      height: 690px;
+      background-color: var(--dark-100);
+      overflow: hidden;
+    }
+
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.95s ease, visibility 0.95s ease;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-slide.active {
+      opacity: 1;
+      visibility: visible;
+      z-index: 2;
+    }
+
+    .hero-slide-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center center;
+      transform: scale(1.04);
+      transition: transform 6.5s ease-out;
+    }
+
+    .hero-slide.active .hero-slide-bg {
+      transform: scale(1);
+    }
+
+    .hero-slide-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg,
+          rgba(20, 24, 28, 0.84) 0%,
+          rgba(20, 24, 28, 0.62) 55%,
+          rgba(20, 24, 28, 0.42) 100%);
+      z-index: 1;
+    }
+
+    .hero-slide-content {
+      position: relative;
+      z-index: 3;
+      max-width: 720px;
+      padding-bottom: 70px;
+      /* Room for overlapping Practice Areas cards */
+    }
+
+    .hero-eyebrow-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      margin-bottom: 1rem;
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s ease 0.2s, transform 0.65s ease 0.2s;
+    }
+
+    .hero-slide.active .hero-eyebrow-wrap {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-eyebrow-line {
+      width: 42px;
+      height: 2px;
+      background-color: var(--primary);
+      display: inline-block;
+    }
+
+    .hero-eyebrow {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+
+    .hero-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(2.25rem, 4.3vw, 3.65rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: #ffffff;
+      margin-bottom: 1.2rem;
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s ease 0.35s, transform 0.7s ease 0.35s;
+    }
+
+    .hero-slide.active .hero-title {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-subtitle {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(0.95rem, 1.35vw, 1.1rem);
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.86);
+      margin-bottom: 2.15rem;
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s ease 0.5s, transform 0.7s ease 0.5s;
+    }
+
+    .hero-slide.active .hero-subtitle {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-cta-wrap {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.65s ease 0.65s, transform 0.65s ease 0.65s;
+    }
+
+    .hero-slide.active .hero-cta-wrap {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Slider Navigation Arrows & Dots */
+    .hero-arrow {
+      position: absolute;
+      top: 46%;
+      transform: translateY(-50%);
+      z-index: 10;
+      width: 48px;
+      height: 48px;
+      background-color: rgba(33, 37, 41, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .hero-arrow:hover {
+      background-color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .hero-arrow.prev {
+      left: 24px;
+    }
+
+    .hero-arrow.next {
+      right: 24px;
+    }
+
+    .hero-dots {
+      position: absolute;
+      bottom: 112px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      display: none;
+    }
+
+    .hero-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 1px solid #fff;
+      background: transparent;
+      padding: 0;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .hero-dot.active,
+    .hero-dot:hover {
+      background: #fff;
+    }
+
+    /* =========================================================================
+       SECTION 03 — PRACTICE AREAS (Overlapping 6-card layout)
+    ========================================================================= */
+    .practice-areas-section {
+      position: relative;
+      z-index: 12;
+      margin-top: -84px;
+      padding-bottom: 70px;
+    }
+
+    .practice-carousel-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 24px 20px;
+      margin: -24px -20px;
+      scroll-behavior: smooth;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: 20px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      overscroll-behavior-x: contain;
+    }
+
+    .practice-carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .practice-slide {
+      flex: 0 0 calc((100% - 80px) / 5);
+      min-width: 0;
+      scroll-snap-align: start;
+    }
+
+    .practice-carousel-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 4.5rem;
+    }
+
+    .practice-carousel-dot {
+      width: 10px;
+      height: 10px;
+      padding: 0;
+      border: 1px solid var(--primary);
+      border-radius: 50%;
+      background: transparent;
+      cursor: pointer;
+      transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .practice-carousel-dot[aria-current="true"] {
+      background-color: var(--primary);
+      transform: scale(1.15);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .practice-carousel-track {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media (max-width: 1439px) {
+      .practice-slide {
+        flex-basis: calc((100% - 60px) / 4);
+      }
+    }
+
+    @media (max-width: 1199px) {
+      .practice-slide {
+        flex-basis: calc((100% - 40px) / 3);
+      }
+    }
+
+    @media (max-width: 991px) {
+      .practice-slide {
+        flex-basis: calc((100% - 20px) / 2);
+      }
+    }
+
+    @media (max-width: 767px) {
+      .practice-slide {
+        flex-basis: 100%;
+      }
+    }
+
+    .custom-card-style-1 {
+      background-color: var(--light);
+      border: 0;
+      border-radius: 0;
+      box-shadow: var(--shadow-1);
+      padding: 2.5rem 2.15rem;
+      height: 100%;
+      transition: transform 300ms ease, box-shadow 300ms ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .custom-card-style-1::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background-color: var(--primary);
+      transform: scaleX(0);
+      transition: transform 300ms ease;
+    }
+
+    .custom-card-style-1:hover {
+      transform: scale(1.03);
+      box-shadow: 0 14px 42px -6px rgba(0, 0, 0, 0.16);
+      z-index: 3;
+    }
+
+    .custom-card-style-1:hover::before {
+      transform: scaleX(1);
+    }
+
+    .practice-icon {
+      width: 52px;
+      height: 52px;
+      margin-bottom: 1.4rem;
+      color: var(--primary);
+    }
+
+    .custom-card-style-1 .card-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: 0.85rem;
+      transition: color 300ms ease;
+    }
+
+    .custom-card-style-1:hover .card-title {
+      color: var(--primary);
+    }
+
+    .custom-card-style-1 .card-text {
+      font-size: 0.88rem;
+      line-height: 1.78;
+      color: var(--default);
+      margin-bottom: 1.35rem;
+    }
+
+    /* =========================================================================
+       SECTION 04 — GLOBAL SERVICE & 6 LOGOS
+    ========================================================================= */
+    .global-service-section {
+      padding: 72px 0 85px;
+      background-color: var(--light);
+    }
+
+    .global-service-signature {
+      margin-top: 1.35rem;
+      width: 195px;
+      height: 56px;
+    }
+
+    .global-service-founder {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--dark);
+      margin-top: 1.75rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .global-image-wrapper {
+      position: relative;
+      padding: 0 0 25px 30px;
+    }
+
+    /* Exact Porto .custom-shape-1 offset gold frame */
+    .custom-shape-1 {
+      position: absolute;
+      top: 25px;
+      left: 0;
+      bottom: 0;
+      right: 30px;
+      background-color: var(--grey-100);
+      border: 4px solid var(--primary);
+      z-index: 0;
+    }
+
+    .global-image-wrapper img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      aspect-ratio: 4 / 3.4;
+      object-fit: cover;
+      box-shadow: var(--shadow-1);
+    }
+
+    .porto-divider {
+      border: 0;
+      border-top: 1px solid #e6e6e6;
+      margin: 0;
+    }
+
+    /* Six Logo Elements Band */
+    .logos-strip {
+      padding: 58px 0;
+      background-color: var(--light);
+    }
+
+    .logo-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 0.5rem;
+      opacity: 0.62;
+      filter: grayscale(100%);
+      transition: opacity 0.3s ease, transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .logo-item:hover {
+      opacity: 1;
+      filter: grayscale(0%);
+      transform: translateY(-2px);
+    }
+
+    /* =========================================================================
+       SECTION 05 & 06 — TESTIMONIALS & STATISTICS
+    ========================================================================= */
+    .testimonials-stats-section {
+      background-color: #a8944d5e;
+      padding: 90px 0 85px;
+    }
+
+    .testimonial-carousel-wrap {
+      position: relative;
+      max-width: 820px;
+      margin: 0 auto;
+      text-align: center;
+      padding-bottom: 1.75rem;
+    }
+
+    .testimonial-quote-mark {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 5rem;
+      line-height: 0.65;
+      color: var(--primary);
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+
+    .testimonial-slides-viewport {
+      position: relative;
+      min-height: 165px;
+    }
+
+    .testimonial-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: opacity 0.45s ease, transform 0.45s ease, visibility 0.45s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .testimonial-slide.active {
+      position: relative;
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .testimonial-text {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 1.8vw, 1.38rem);
+      font-style: italic;
+      line-height: 1.75;
+      color: var(--dark);
+      margin-bottom: 1.25rem;
+    }
+
+    .testimonial-author {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+
+    .custom-dots-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-top: 1.25rem;
+    }
+
+    .custom-dot-btn {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #dc212100;
+      border: 1px solid #000000;
+      padding: 0;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .custom-dot-btn.active,
+    .custom-dot-btn:hover {
+      background-color: var(--dark);
+      border-color: var(--dark);
+    }
+
+    /* Statistics Strip */
+    .stats-divider {
+      border-top: 1px solid #e0e0e0;
+      margin: 3.5rem 0 3.25rem;
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 0.75rem 0.5rem;
+    }
+
+    .stat-value-wrap {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(2.45rem, 3.8vw, 3.25rem);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-append {
+      color: var(--primary);
+      margin-left: 2px;
+    }
+
+    .stat-label {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--default);
+      margin: 0;
+    }
+
+    /* =========================================================================
+       SECTION 07 & 08 — FAQ ACCORDION & CONSULTATION FORM
+    ========================================================================= */
+    .faq-consultation-section {
+      background-color: var(--grey-100);
+      padding: 70px 0 95px;
+    }
+
+    .custom-accordion-style-1 .faq-card {
+      background-color: var(--light);
+      border: 0;
+      margin-bottom: 14px;
+      box-shadow: 0 3px 16px -4px rgba(0, 0, 0, 0.05);
+    }
+
+    .faq-header-btn {
+      width: 100%;
+      position: relative;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--dark);
+      background-color: var(--light);
+      border: 0;
+      padding: 20px 52px 20px 26px;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 300ms ease, color 300ms ease;
+      display: flex;
+      align-items: center;
+    }
+
+    .faq-header-btn::after {
+      content: '+';
+      position: absolute;
+      top: 50%;
+      right: 24px;
+      font-size: 1.25rem;
+      font-weight: 400;
+      transform: translate3d(0, -50%, 0) rotate(0deg);
+      transform-origin: 50% 50%;
+      transition: transform 300ms ease;
+      line-height: 1;
+    }
+
+    .faq-header-btn[aria-expanded="true"] {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .faq-header-btn[aria-expanded="true"]::after {
+      transform: translate3d(0, -50%, 0) rotate(45deg);
+      color: #ffffff;
+    }
+
+    .faq-body-wrap {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease;
+    }
+
+    .faq-card.active .faq-body-wrap {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-body-inner {
+      overflow: hidden;
+    }
+
+    .faq-body-content {
+      padding: 20px 26px 24px;
+      font-size: 0.88rem;
+      line-height: 1.8;
+      color: var(--default);
+      border-top: 1px solid #f2f2f2;
+    }
+
+    /* Section 08 Consultation Card */
+    .consultation-card {
+      background-color: var(--light);
+      padding: 3rem 2.65rem;
+      box-shadow: var(--shadow-1);
+      border-top: 4px solid var(--primary);
+    }
+
+    .custom-form-style-1 .form-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: 0.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .custom-form-style-1 .form-control {
+      height: calc(1.8em + 1.6rem + 2px);
+      padding: 0.9rem 1.2rem;
+      background-color: var(--grey-100);
+      border: 1px solid var(--grey-100);
+      border-radius: 0;
+      font-size: 0.88rem;
+      color: var(--dark);
+      line-height: 1.5;
+      box-shadow: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .custom-form-style-1 .form-control::placeholder {
+      color: #9e9e9e;
+    }
+
+    .custom-form-style-1 .form-control:focus {
+      background-color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: none;
+    }
+
+    .custom-form-style-1 .form-control.is-invalid {
+      border-color: #dc3545;
+      background-image: none;
+    }
+
+    .form-feedback {
+      display: none;
+      padding: 0.9rem 1.15rem;
+      margin-bottom: 1.2rem;
+      font-size: 0.84rem;
+      border-radius: 0;
+    }
+
+    .form-feedback.success {
+      display: block;
+      background-color: #e9f6ee;
+      border-left: 3px solid #28a745;
+      color: #1c5c2e;
+    }
+
+    .form-feedback.error {
+      display: block;
+      background-color: #fdeeee;
+      border-left: 3px solid #dc3545;
+      color: #842029;
+    }
+
+    /* =========================================================================
+       SECTION 09 — LEGAL TEAM (6 profile entries)
+    ========================================================================= */
+    .legal-team-section {
+      padding: 95px 0 90px;
+      background-color: var(--light);
+    }
+
+    .attorney-card {
+      background-color: var(--light);
+      height: 100%;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .attorney-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .attorney-photo-wrap {
+      position: relative;
+      overflow: hidden;
+      background-color: #eaeaea;
+      aspect-ratio: 3 / 3.65;
+    }
+
+    .attorney-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.55s ease;
+    }
+
+    .attorney-card:hover .attorney-photo-wrap img {
+      transform: scale(1.05);
+    }
+
+    .attorney-body {
+      padding: 1.65rem 1.35rem 1.85rem;
+      background-color: var(--light);
+      border-bottom: 1px solid #ececec;
+    }
+
+    .attorney-name {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .attorney-role {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: var(--primary);
+      display: block;
+      margin-bottom: 0.9rem;
+    }
+
+    .attorney-desc {
+      font-size: 0.85rem;
+      line-height: 1.72;
+      color: var(--default);
+      margin-bottom: 1.15rem;
+    }
+
+    /* =========================================================================
+       SECTION 10 — RESOURCES & COMMITMENT
+    ========================================================================= */
+    .resources-section {
+      padding: 88px 0 75px;
+      background-color: var(--light);
+    }
+
+    .resources-checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .resources-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--dark);
+      margin-bottom: 0.85rem;
+    }
+
+    .resources-checklist i {
+      color: var(--primary);
+      font-size: 0.85rem;
+    }
+
+    .resources-image-box {
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-1);
+    }
+
+    .resources-image-box img {
+      width: 100%;
+      aspect-ratio: 16 / 10.5;
+      object-fit: cover;
+    }
+
+    /* =========================================================================
+       SECTION 11 — GET LEGAL HELP (3 content blocks)
+    ========================================================================= */
+    .get-legal-help-section {
+      padding: 0 0 92px;
+      background-color: var(--light);
+    }
+
+    .legal-help-card {
+      position: relative;
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2.6rem 2rem;
+      overflow: hidden;
+      background-color: var(--dark-100);
+    }
+
+    .legal-help-card-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transition: transform 0.6s ease;
+      z-index: 0;
+    }
+
+    .legal-help-card:hover .legal-help-card-bg {
+      transform: scale(1.07);
+    }
+
+    .legal-help-card-overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(24, 28, 32, 0.78);
+      transition: background-color 0.3s ease;
+      z-index: 1;
+    }
+
+    .legal-help-card:hover .legal-help-card-overlay {
+      background-color: rgba(24, 28, 32, 0.68);
+    }
+
+    .legal-help-card-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .legal-help-icon {
+      width: 50px;
+      height: 50px;
+      margin: 0 auto 1.15rem;
+      color: var(--primary);
+    }
+
+    .legal-help-card h4 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 0.65rem;
+    }
+
+    .legal-help-card p {
+      font-size: 0.85rem;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 0;
+    }
+
+    /* =========================================================================
+       SECTION 12 — CONTACT DETAILS / EXPERIENCED ATTORNEYS CTA
+    ========================================================================= */
+    .experienced-cta-section {
+      position: relative;
+      padding: 88px 0;
+      background-color: var(--dark-100);
+      background-size: cover;
+      background-position: center center;
+      background-attachment: scroll;
+      overflow: hidden;
+    }
+
+    .experienced-cta-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg,
+          rgba(22, 24, 27, 0.90) 0%,
+          rgba(22, 24, 27, 0.82) 100%);
+      z-index: 1;
+    }
+
+    .experienced-cta-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .cta-contact-list li {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 0.98rem;
+      font-weight: 500;
+    }
+
+    .cta-contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(173, 146, 99, 0.55);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .cta-contact-list a:hover {
+      color: var(--primary);
+    }
+
+    /* =========================================================================
+       SECTION 13 — RECENT CASES (Exact Porto .custom-card-style-2 overlap!)
+    ========================================================================= */
+    .recent-cases-section {
+      padding: 96px 0 92px;
+      background-color: var(--light);
+    }
+
+    .custom-card-style-2 {
+      position: relative;
+      border: 0;
+      background: transparent;
+      height: 100%;
+    }
+
+    .custom-card-style-2 .card-img-wrap {
+      padding-left: 35px;
+      overflow: hidden;
+    }
+
+    .custom-card-style-2 .card-img-inner {
+      overflow: hidden;
+      aspect-ratio: 4 / 3.15;
+    }
+
+    .custom-card-style-2 .card-img-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+
+    .custom-card-style-2:hover .card-img-inner img {
+      transform: scale(1.06);
+    }
+
+    .custom-card-style-2 .card-body {
+      position: relative;
+      background-color: var(--light);
+      margin-top: -70px;
+      max-width: 83%;
+      padding: 1.75rem 1.8rem 1.85rem;
+      box-shadow: var(--shadow-2);
+      z-index: 2;
+      transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    .custom-card-style-2:hover .card-body {
+      box-shadow: var(--shadow-1);
+      transform: translateY(-4px);
+    }
+
+    .case-category {
+      display: block;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .case-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--dark);
+      margin-bottom: 1.05rem;
+    }
+
+    /* =========================================================================
+       SECTION 14 — ARISTOTLE QUOTE
+    ========================================================================= */
+    .aristotle-quote-section {
+      padding: 88px 0;
+      background-color: var(--grey-100);
+      text-align: center;
+      position: relative;
+    }
+
+    .aristotle-quote-mark {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 7rem;
+      line-height: 0.42;
+      color: var(--primary);
+      display: block;
+      margin-bottom: 1.15rem;
+    }
+
+    .aristotle-quote-text {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.32rem, 2.35vw, 1.82rem);
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.6;
+      color: var(--dark);
+      max-width: 780px;
+      margin: 0 auto 1.65rem;
+    }
+
+    .aristotle-author {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 0.15rem;
+    }
+
+    .aristotle-role {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      color: var(--default);
+      margin: 0;
+    }
+
+    /* =========================================================================
+       SECTION 15 — BLOG (2 Cards + VIEW BLOG button)
+    ========================================================================= */
+    .blog-section {
+      padding: 96px 0 92px;
+      background-color: var(--light);
+    }
+
+    .blog-card {
+      background-color: var(--light);
+      box-shadow: var(--shadow-2);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-1);
+    }
+
+    .blog-card-img {
+      overflow: hidden;
+      aspect-ratio: 16 / 9.5;
+    }
+
+    .blog-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+
+    .blog-card:hover .blog-card-img img {
+      transform: scale(1.05);
+    }
+
+    .blog-card-body {
+      padding: 2rem 2.15rem 2.2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--default);
+      margin-bottom: 0.85rem;
+    }
+
+    .blog-meta-sep {
+      color: var(--grey-500);
+    }
+
+    .blog-card-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--dark);
+      margin-bottom: 0.85rem;
+      transition: color 0.25s ease;
+    }
+
+    .blog-card:hover .blog-card-title {
+      color: var(--primary);
+    }
+
+    .blog-card-excerpt {
+      font-size: 0.88rem;
+      line-height: 1.8;
+      color: var(--default);
+      margin-bottom: 1.4rem;
+      flex: 1;
+    }
+
+    /* =========================================================================
+       SECTION 16 — FOOTER (4 columns + copyright)
+    ========================================================================= */
+    #footer {
+      background-color: var(--dark-footer);
+      color: #9e9e9e;
+      font-size: 0.85rem;
+      line-height: 1.85;
+    }
+
+    .footer-main {
+      padding: 78px 0 58px;
+    }
+
+    .footer-heading {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 1.4rem;
+      position: relative;
+      padding-bottom: 0.65rem;
+    }
+
+    .footer-heading::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background-color: var(--primary);
+    }
+
+    .footer-links-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links-list li {
+      margin-bottom: 0.58rem;
+    }
+
+    .footer-links-list a {
+      color: #a4a9ae;
+      font-size: 0.84rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    .footer-links-list a:hover {
+      color: var(--primary);
+      transform: translateX(4px);
+    }
+
+    .footer-links-list a.view-all-link {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.74rem;
+      letter-spacing: 1px;
+      margin-top: 0.45rem;
+    }
+
+    .footer-contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-contact-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.8rem;
+      margin-bottom: 0.9rem;
+      color: #c7cbcf;
+      font-size: 0.85rem;
+    }
+
+    .footer-contact-list i {
+      color: var(--primary);
+      margin-top: 5px;
+      width: 14px;
+      text-align: center;
+    }
+
+    .footer-contact-list a {
+      color: #c7cbcf;
+    }
+
+    .footer-contact-list a:hover {
+      color: var(--primary);
+    }
+
+    .footer-social {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      list-style: none;
+      padding: 0;
+      margin: 1.4rem 0 0;
+    }
+
+    .footer-social a {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #d0d3d6;
+      font-size: 0.82rem;
+      transition: all 0.25s ease;
+    }
+
+    .footer-social a:hover {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .footer-copyright {
+      background-color: var(--dark-200);
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 22px 0;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #83888d;
+    }
+
+    /* Back to Top Button */
+    .scroll-to-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 42px;
+      height: 42px;
+      background-color: var(--dark);
+      color: #ffffff;
+      border: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.28s ease;
+      z-index: 1020;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+    }
+
+    .scroll-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .scroll-to-top:hover {
+      background-color: var(--primary);
+    }
+
+    /* Detail Modal Styling */
+    .porto-modal .modal-content {
+      border-radius: 0;
+      border: 0;
+      border-top: 4px solid var(--primary);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+    }
+
+    .porto-modal .modal-header {
+      border-bottom: 1px solid #efefef;
+      padding: 1.5rem 2rem 1.25rem;
+    }
+
+    .porto-modal .modal-body {
+      padding: 1.85rem 2rem;
+    }
+
+    .porto-modal .modal-footer {
+      border-top: 1px solid #efefef;
+      padding: 1rem 2rem 1.35rem;
+    }
+
+    /* GSAP safe animation reveal classes */
+    .gsap-reveal {
+      will-change: transform, opacity;
+    }
+
+    .js-gsap-ready .gsap-reveal.is-pending {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    /* =========================================================================
+       RESPONSIVE BREAKPOINTS (1920, 1440, 1366, 1024, 768, 390, 375)
+    ========================================================================= */
+    @media (max-width: 1199px) {
+      .header-nav-list>li>a {
+        padding: 1.05rem 0.82rem;
+        font-size: 13.5px;
+      }
+
+      .hero-slider-section {
+        height: 620px;
+      }
+    }
+
+    @media (max-width: 991px) {
+      .header-top-right .header-social-icons {
+        display: none;
+      }
+
+      .header-nav-main {
+        display: none;
+      }
+
+      .mobile-menu-toggle {
+        display: inline-flex;
+      }
+
+      .header-nav-inner {
+        min-height: 76px;
+      }
+
+      .hero-slider-section {
+        height: 550px;
+      }
+
+      .hero-arrow {
+        display: none;
+      }
+
+      .hero-dots {
+        bottom: 92px;
+      }
+
+      .practice-areas-section {
+        margin-top: -54px;
+      }
+
+      .global-image-wrapper {
+        margin-top: 2.5rem;
+      }
+
+      .consultation-card {
+        margin-top: 2.75rem;
+      }
+
+      .experienced-cta-section {
+        text-align: center;
+      }
+
+      .cta-contact-list {
+        align-items: center;
+        margin-bottom: 2.25rem;
+      }
+
+      .resources-image-box {
+        margin-top: 2.25rem;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .header-top-contacts {
+        gap: 0.75rem;
+      }
+
+      .header-top-contacts .hide-mobile-contact {
+        display: none;
+      }
+
+      .header-top-cta {
+        padding: 0 1rem;
+        font-size: 0.68rem;
+        min-height: 42px;
+      }
+
+      .header-top-inner {
+        min-height: 42px;
+      }
+
+      .hero-slider-section {
+        height: 510px;
+      }
+
+      .hero-slide-content {
+        padding-bottom: 30px;
+      }
+
+      .hero-dots {
+        bottom: 38px;
+      }
+
+      .practice-areas-section {
+        margin-top: 0;
+        padding-top: 48px;
+      }
+
+      .custom-card-style-2 .card-img-wrap {
+        padding-left: 0;
+      }
+
+      .custom-card-style-2 .card-body {
+        max-width: 92%;
+        margin-top: -48px;
+      }
+
+      .consultation-card {
+        padding: 2.15rem 1.5rem;
+      }
+
+      .blog-card-body {
+        padding: 1.5rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .porto-logo-brand {
+        font-size: 1.32rem;
+      }
+
+      .header-top-cta {
+        padding: 0 0.72rem;
+        letter-spacing: 0.3px;
+      }
+
+      .hero-title {
+        font-size: 1.95rem;
+      }
+
+      .btn-porto-primary,
+      .btn-porto-outline-light,
+      .btn-porto-dark {
+        padding: 0.82rem 1.45rem;
+        font-size: 0.72rem;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <!-- =======================================================================
+       SECTION 01 — HEADER
+  ======================================================================= -->
+  <header id="header">
+    <!-- Top Contact Strip -->
+    <div class="header-top">
+      <div class="container-porto">
+        <div class="header-top-inner">
+          <div class="header-top-contacts">
+            <a href="tel:8001234567" aria-label="Call Porto Law Firm">
+              <i class="fa-solid fa-phone"></i>
+              <span>(800) 123-4567</span>
+            </a>
+            <a href="mailto:porto@portotheme.com" class="hide-mobile-contact">
+              <i class="fa-regular fa-envelope"></i>
+              <span>porto@portotheme.com</span>
+            </a>
+            <span class="hide-mobile-contact">
+              <i class="fa-regular fa-clock"></i>
+              <span>Mon - Fri 9am - 6pm</span>
+            </span>
+          </div>
+          <div class="header-top-right">
+            <ul class="header-social-icons" aria-label="Social media">
+              <li><a href="#footer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+              <li><a href="#footer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+              <li><a href="#footer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></li>
+            </ul>
+            <a href="#request-consultation" class="header-top-cta">REQUEST CONSULTATION</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Wrapper (Sticky on Scroll) -->
+    <div class="header-nav-wrapper">
+      <div class="container-porto">
+        <div class="header-nav-inner">
+          <!-- Original Porto Logo -->
+          <a href="#top" class="porto-logo" aria-label="Porto Law Firm Home">
+            <svg class="porto-logo-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <rect x="2" y="2" width="40" height="40" stroke="#ad9263" stroke-width="2" />
+              <path d="M22 9V33" stroke="#212529" stroke-width="2" stroke-linecap="square" />
+              <path d="M12 15H32" stroke="#212529" stroke-width="2" stroke-linecap="square" />
+              <path d="M15 33H29" stroke="#ad9263" stroke-width="2.5" stroke-linecap="square" />
+              <path d="M12 15L8.5 23.5H15.5L12 15Z" stroke="#ad9263" stroke-width="1.6" stroke-linejoin="round" />
+              <path d="M32 15L28.5 23.5H35.5L32 15Z" stroke="#ad9263" stroke-width="1.6" stroke-linejoin="round" />
+            </svg>
+            <span class="porto-logo-text">
+              <span class="porto-logo-brand">PORTO</span>
+              <span class="porto-logo-sub">LAW FIRM</span>
+            </span>
+          </a>
+
+          <!-- Desktop Main Nav -->
+          <nav class="header-nav-main" aria-label="Primary navigation">
+            <ul class="header-nav-list">
+              <li><a href="#hero" class="active">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li class="has-dropdown" id="practiceDropdown">
+                <a href="#practice-areas" id="practiceDropdownToggle" aria-haspopup="true" aria-expanded="false">
+                  Practice Areas <i class="fa-solid fa-chevron-down caret-icon"></i>
+                </a>
+                <ul class="nav-dropdown-menu" aria-label="Practice Areas submenu">
+                  <li><a href="#practice-areas" data-practice-open="Family Law">Family Law <i
+                        class="fa-solid fa-angle-right"></i></a></li>
+                  <li><a href="#practice-areas" data-practice-open="Capital Law">Capital Law <i
+                        class="fa-solid fa-angle-right"></i></a></li>
+                  <li><a href="#practice-areas" data-practice-open="Business Law">Business Law <i
+                        class="fa-solid fa-angle-right"></i></a></li>
+                  <li><a href="#practice-areas" data-practice-open="Accident &amp; Injury Law">Accident &amp; Injury Law
+                      <i class="fa-solid fa-angle-right"></i></a></li>
+                  <li><a href="#practice-areas" data-practice-open="Health Law">Health Law <i
+                        class="fa-solid fa-angle-right"></i></a></li>
+                </ul>
+              </li>
+              <li><a href="#attorneys">Attorney</a></li>
+              <li><a href="#cases">Case Study</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Search Icon & Live Dropdown -->
+            <div class="header-search-wrap">
+              <button type="button" class="header-search-btn" id="searchToggleBtn" aria-label="Toggle search"
+                aria-expanded="false">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+              <div class="header-search-box" id="headerSearchBox" role="search">
+                <form id="headerSearchForm" class="search-input-group" autocomplete="off">
+                  <input type="text" id="headerSearchInput" placeholder="Search practice areas, attorneys..."
+                    aria-label="Search site" />
+                  <button type="submit" aria-label="Submit search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </button>
+                </form>
+                <div class="search-results-list" id="searchResultsList"></div>
+              </div>
+            </div>
+          </nav>
+
+          <!-- Mobile Hamburger -->
+          <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu"
+            aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-nav-drawer" id="mobileNavDrawer">
+        <div class="container-porto">
+          <ul class="mobile-nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li>
+              <button type="button" class="mobile-sub-toggle" id="mobilePracticeToggle" aria-expanded="false">
+                Practice Areas <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <ul class="mobile-submenu" id="mobilePracticeSubmenu">
+                <li><a href="#practice-areas" data-practice-open="Family Law">Family Law</a></li>
+                <li><a href="#practice-areas" data-practice-open="Capital Law">Capital Law</a></li>
+                <li><a href="#practice-areas" data-practice-open="Business Law">Business Law</a></li>
+                <li><a href="#practice-areas" data-practice-open="Accident &amp; Injury Law">Accident &amp; Injury
+                    Law</a></li>
+                <li><a href="#practice-areas" data-practice-open="Health Law">Health Law</a></li>
+              </ul>
+            </li>
+            <li><a href="#attorneys">Attorney</a></li>
+            <li><a href="#cases">Case Study</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="px-3 pt-3">
+            <a href="#request-consultation" class="btn-porto-primary w-100">REQUEST CONSULTATION</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="header-spacer" aria-hidden="true"></div>
+  </header>
+
+  <main role="main">
+
+    <!-- =======================================================================
+         SECTION 02 — HERO SLIDER (Exact 2 slides)
+    ======================================================================= -->
+    <section id="hero" class="hero-slider-section" aria-label="Featured Hero Slider">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" data-slide-index="0">
+        <div class="hero-slide-bg"
+          style="background-image: url('https://images.pexels.com/photos/6077091/pexels-photo-6077091.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200');">
+        </div>
+        <div class="hero-slide-overlay"></div>
+        <div class="container-porto position-relative">
+          <div class="hero-slide-content">
+            <div class="hero-eyebrow-wrap">
+              <span class="hero-eyebrow-line"></span>
+              <span class="hero-eyebrow">PORTO LAW FIRM</span>
+            </div>
+            <h1 class="hero-title">Attorneys At Law Located In Los Angeles, Ca</h1>
+            <p class="hero-subtitle">More Than 50 Years Combined Experience Serving Businesses</p>
+            <div class="hero-cta-wrap">
+              <a href="#request-consultation" class="btn-porto-primary">CONTACT US</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="hero-slide" data-slide-index="1">
+        <div class="hero-slide-bg"
+          style="background-image: url('https://images.pexels.com/photos/13657161/pexels-photo-13657161.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200');">
+        </div>
+        <div class="hero-slide-overlay"></div>
+        <div class="container-porto position-relative">
+          <div class="hero-slide-content">
+            <div class="hero-eyebrow-wrap">
+              <span class="hero-eyebrow-line"></span>
+              <span class="hero-eyebrow">SOLID EXPERIENCE</span>
+            </div>
+            <h2 class="hero-title">Extensive Resources And Commitment To Client</h2>
+            <p class="hero-subtitle">More Than 50 Years Combined Experience Serving Businesses</p>
+            <div class="hero-cta-wrap">
+              <a href="#request-consultation" class="btn-porto-primary">CONTACT US</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Arrows -->
+      <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Previous slide">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button type="button" class="hero-arrow next" id="heroNext" aria-label="Next slide">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <!-- Slider Dots -->
+      <div class="hero-dots" aria-label="Slide pagination">
+        <button type="button" class="hero-dot active" data-goto-slide="0" aria-label="Go to slide 1"></button>
+        <button type="button" class="hero-dot" data-goto-slide="1" aria-label="Go to slide 2"></button>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 03 — PRACTICE AREAS (Exact 6-card arrangement, Family Law twice)
+    ======================================================================= -->
+    <section id="practice-areas" class="practice-areas-section">
+      <div class="container-porto">
+        <div class="practice-carousel-track" id="practiceAreasTrack" aria-label="Practice areas" tabindex="0">
+
+          <!-- Card 1: Family Law -->
+          <div class="practice-slide gsap-reveal" role="group" aria-roledescription="slide">
+            <article class="custom-card-style-1">
+              <svg class="practice-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="19" cy="17" r="6" />
+                <circle cx="35" cy="17" r="6" />
+                <circle cx="27" cy="24" r="4.5" />
+                <path d="M7 43c0-6.5 5.2-11.5 11.8-11.5 2.4 0 4.6.6 6.4 1.8" />
+                <path d="M47 43c0-6.5-5.2-11.5-11.8-11.5-2.4 0-4.6.6-6.4 1.8" />
+                <path d="M18 44c0-5 4-9 9-9s9 4 9 9" />
+              </svg>
+              <h3 class="card-title">Family Law</h3>
+              <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat orci, ac
+                auctor lacus tincidunt ut...</p>
+              <a href="#practice-areas" class="custom-read-more-link" data-practice-open="Family Law">
+                READ MORE
+                <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon fill="currentColor"
+                    points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                </svg>
+              </a>
+            </article>
+          </div>
+
+          <!-- Card 2: Capital Law -->
+          <div class="practice-slide gsap-reveal" role="group" aria-roledescription="slide">
+            <article class="custom-card-style-1">
+              <svg class="practice-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M27 7L8 16h38L27 7z" />
+                <path d="M13 20v18M22 20v18M32 20v18M41 20v18" />
+                <path d="M8 42h38M6 46h42" />
+                <circle cx="27" cy="13" r="1.4" fill="currentColor" />
+              </svg>
+              <h3 class="card-title">Capital Law</h3>
+              <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat orci, ac
+                auctor lacus tincidunt ut...</p>
+              <a href="#practice-areas" class="custom-read-more-link" data-practice-open="Capital Law">
+                READ MORE
+                <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon fill="currentColor"
+                    points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                </svg>
+              </a>
+            </article>
+          </div>
+
+          <!-- Card 3: Business Law -->
+          <div class="practice-slide gsap-reveal" role="group" aria-roledescription="slide">
+            <article class="custom-card-style-1">
+              <svg class="practice-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="7" y="16" width="40" height="29" rx="1.5" />
+                <path d="M19 16v-5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5" />
+                <path d="M7 27h40" />
+                <rect x="24" y="24" width="6" height="6" />
+              </svg>
+              <h3 class="card-title">Business Law</h3>
+              <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat orci, ac
+                auctor lacus tincidunt ut...</p>
+              <a href="#practice-areas" class="custom-read-more-link" data-practice-open="Business Law">
+                READ MORE
+                <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon fill="currentColor"
+                    points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                </svg>
+              </a>
+            </article>
+          </div>
+
+          <!-- Card 4: Accident & Injury Law -->
+          <div class="practice-slide gsap-reveal" role="group" aria-roledescription="slide">
+            <article class="custom-card-style-1">
+              <svg class="practice-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M27 7l17 6v14c0 10.5-7 17.5-17 20-10-2.5-17-9.5-17-20V13l17-6z" />
+                <path d="M27 19v15M20 26.5h14" stroke-width="2" />
+              </svg>
+              <h3 class="card-title">Accident &amp; Injury Law</h3>
+              <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat orci, ac
+                auctor lacus tincidunt ut...</p>
+              <a href="#practice-areas" class="custom-read-more-link" data-practice-open="Accident &amp; Injury Law">
+                READ MORE
+                <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon fill="currentColor"
+                    points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                </svg>
+              </a>
+            </article>
+          </div>
+
+          <!-- Card 5: Health Law -->
+          <div class="practice-slide gsap-reveal" role="group" aria-roledescription="slide">
+            <article class="custom-card-style-1">
+              <svg class="practice-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path
+                  d="M27 44S10 33.4 10 20.8c0-5.4 4.2-9.8 9.6-9.8 3.2 0 5.9 1.6 7.4 4.1 1.5-2.5 4.2-4.1 7.4-4.1 5.4 0 9.6 4.4 9.6 9.8C44 33.4 27 44 27 44z" />
+                <path d="M16 26h5l2.5-5 4 10 2.5-5h8" />
+              </svg>
+              <h3 class="card-title">Health Law</h3>
+              <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat orci, ac
+                auctor lacus tincidunt ut...</p>
+              <a href="#practice-areas" class="custom-read-more-link" data-practice-open="Health Law">
+                READ MORE
+                <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon fill="currentColor"
+                    points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                </svg>
+              </a>
+            </article>
+          </div>
+
+          <!-- Card 6: Family Law (Preserved duplicate matching exact reference!) -->
+          <div class="practice-slide gsap-reveal" role="group" aria-roledescription="slide">
+            <article class="custom-card-style-1">
+              <svg class="practice-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="19" cy="17" r="6" />
+                <circle cx="35" cy="17" r="6" />
+                <circle cx="27" cy="24" r="4.5" />
+                <path d="M7 43c0-6.5 5.2-11.5 11.8-11.5 2.4 0 4.6.6 6.4 1.8" />
+                <path d="M47 43c0-6.5-5.2-11.5-11.8-11.5-2.4 0-4.6.6-6.4 1.8" />
+                <path d="M18 44c0-5 4-9 9-9s9 4 9 9" />
+              </svg>
+              <h3 class="card-title">Family Law</h3>
+              <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat orci, ac
+                auctor lacus tincidunt ut...</p>
+              <a href="#practice-areas" class="custom-read-more-link" data-practice-open="Family Law">
+                READ MORE
+                <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon fill="currentColor"
+                    points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                </svg>
+              </a>
+            </article>
+          </div>
+
+        </div>
+        <div class="practice-carousel-dots" id="practiceAreasDots" role="group"
+          aria-label="Practice area carousel pagination"></div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 04 — GLOBAL SERVICE (+ 6 Visible Partner Logo Elements)
+    ======================================================================= -->
+    <section id="about" class="global-service-section">
+      <div class="container-porto">
+        <div class="row align-items-center">
+          <div class="col-lg-6 gsap-reveal">
+            <h2 class="section-heading mb-4">Global Service Provided By Exceptional Attorneys</h2>
+            <p class="mb-4" style="font-size: 0.94rem;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+              imperdiet libero id nisi euismod, sed porta est consectetur. Vestibulum auctor felis eget orci semper
+              vestibulum. Pellentesque ultricies nibh gravida, accumsan libero luctus, molestie nunc. In nibh ipsum.</p>
+            <p class="global-service-founder">JOHN DOE - CEO &amp; FOUNDER</p>
+            <!-- Crisp handwritten signature SVG matching reference signature.png -->
+            <svg class="global-service-signature" viewBox="0 0 240 68" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-label="John Doe signature">
+              <path
+                d="M12 48C22 30 34 10 38 14C42 18 20 52 29 53C38 54 52 26 57 26C62 26 50 47 58 47C66 47 73 25 79 25C84 25 74 46 82 46C90 46 98 20 105 14C108 11 94 49 102 48C108 47 116 33 123 36C128 38 124 46 131 45C138 44 150 22 158 18C164 15 152 46 164 46C174 46 184 31 190 32C195 33 189 45 200 44C209 43 219 36 228 34"
+                stroke="#212529" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M68 56C106 53 162 49 216 49" stroke="#ad9263" stroke-width="1.35" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="col-lg-5 offset-lg-1 gsap-reveal">
+            <div class="global-image-wrapper">
+              <div class="custom-shape-1" aria-hidden="true"></div>
+              <img
+                src="https://images.pexels.com/photos/7876197/pexels-photo-7876197.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                alt="Porto Law Firm attorneys consulting in conference room" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="porto-divider" />
+
+    <!-- Six Visible Logo Elements (Matching logo-8.png to logo-13.png positions) -->
+    <div class="logos-strip" aria-label="Recognitions and affiliated partners">
+      <div class="container-porto">
+        <div class="row align-items-center text-center g-4">
+          <div class="col-6 col-md-4 col-lg-2 gsap-reveal">
+            <div class="logo-item" title="Bar Association Member">
+              <svg viewBox="0 0 130 42" width="124" height="40" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Legal Partner Logo 1">
+                <circle cx="18" cy="21" r="10" fill="none" stroke="#212529" stroke-width="2" />
+                <circle cx="18" cy="21" r="4" fill="#ad9263" />
+                <text x="36" y="26" font-family="Lora, serif" font-size="14" font-weight="700" fill="#212529"
+                  letter-spacing="1">JUSTICE</text>
+              </svg>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 gsap-reveal">
+            <div class="logo-item" title="California Legal Counsel">
+              <svg viewBox="0 0 130 42" width="124" height="40" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Legal Partner Logo 2">
+                <rect x="8" y="10" width="20" height="22" fill="none" stroke="#212529" stroke-width="2" />
+                <line x1="13" y1="16" x2="23" y2="16" stroke="#ad9263" stroke-width="2" />
+                <line x1="13" y1="22" x2="23" y2="22" stroke="#212529" stroke-width="1.8" />
+                <text x="36" y="26" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#212529"
+                  letter-spacing="1.5">LEXCORP</text>
+              </svg>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 gsap-reveal">
+            <div class="logo-item" title="National Trial Lawyers">
+              <svg viewBox="0 0 130 42" width="124" height="40" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Legal Partner Logo 3">
+                <polygon points="18,8 28,26 8,26" fill="none" stroke="#212529" stroke-width="2" />
+                <circle cx="18" cy="21" r="2.2" fill="#ad9263" />
+                <text x="36" y="26" font-family="Lora, serif" font-size="14" font-weight="700" fill="#212529"
+                  letter-spacing="0.8">VERITAS</text>
+              </svg>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 gsap-reveal">
+            <div class="logo-item" title="Chamber of Commerce">
+              <svg viewBox="0 0 130 42" width="124" height="40" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Legal Partner Logo 4">
+                <rect x="9" y="13" width="18" height="16" transform="rotate(45 18 21)" fill="none" stroke="#212529"
+                  stroke-width="2" />
+                <text x="38" y="26" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#212529"
+                  letter-spacing="1.2">COUNSEL</text>
+              </svg>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 gsap-reveal">
+            <div class="logo-item" title="American Arbitration Guild">
+              <svg viewBox="0 0 130 42" width="124" height="40" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Legal Partner Logo 5">
+                <path d="M10 30L18 10L26 30" fill="none" stroke="#212529" stroke-width="2" />
+                <line x1="12" y1="24" x2="24" y2="24" stroke="#ad9263" stroke-width="2" />
+                <text x="36" y="26" font-family="Lora, serif" font-size="14" font-weight="700" fill="#212529"
+                  letter-spacing="1">EQUITAS</text>
+              </svg>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 gsap-reveal">
+            <div class="logo-item" title="Pacific Bar Society">
+              <svg viewBox="0 0 130 42" width="124" height="40" xmlns="http://www.w3.org/2000/svg"
+                aria-label="Legal Partner Logo 6">
+                <circle cx="15" cy="21" r="8" fill="none" stroke="#212529" stroke-width="2" />
+                <circle cx="23" cy="21" r="8" fill="none" stroke="#ad9263" stroke-width="2" />
+                <text x="38" y="26" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="#212529"
+                  letter-spacing="1.5">FORUM</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =======================================================================
+         SECTION 05 — TESTIMONIALS & REVIEWS & SECTION 06 — STATISTICS
+    ======================================================================= -->
+    <section id="testimonials" class="testimonials-stats-section">
+      <div class="container-porto">
+        <div class="text-center mb-4 gsap-reveal">
+          <span class="section-eyebrow">TESTIMONIALS &amp; REVIEWS</span>
+          <h2 class="section-heading">Satisfied Client Stories</h2>
+        </div>
+
+        <div class="testimonial-carousel-wrap gsap-reveal">
+          <span class="testimonial-quote-mark" aria-hidden="true">&ldquo;</span>
+          <div class="testimonial-slides-viewport" id="testimonialViewport">
+            <div class="testimonial-slide active" data-t-index="0">
+              <p class="testimonial-text">&ldquo; Cras a elit sit a met leo accumsan volutpat. Suspendisse hendrerit
+                vehicula leo, vel efficitur fils utlricies non. Integer aliquet ullamcorper. &rdquo;</p>
+              <strong class="testimonial-author">- John Doe, Los Angeles, CA</strong>
+            </div>
+            <div class="testimonial-slide" data-t-index="1">
+              <p class="testimonial-text">&ldquo; Cras a elit sit a met leo accumsan volutpat. Suspendisse hendrerit
+                vehicula leo, vel efficitur fils utlricies non. Integer aliquet ullamcorper. &rdquo;</p>
+              <strong class="testimonial-author">- John Doe, Los Angeles, CA</strong>
+            </div>
+            <div class="testimonial-slide" data-t-index="2">
+              <p class="testimonial-text">&ldquo; Cras a elit sit a met leo accumsan volutpat. Suspendisse hendrerit
+                vehicula leo, vel efficitur fils utlricies non. Integer aliquet ullamcorper. &rdquo;</p>
+              <strong class="testimonial-author">- John Doe, Los Angeles, CA</strong>
+            </div>
+          </div>
+          <div class="custom-dots-row" aria-label="Testimonial pagination">
+            <button type="button" class="custom-dot-btn active" data-t-dot="0" aria-label="Testimonial 1"></button>
+            <button type="button" class="custom-dot-btn" data-t-dot="1" aria-label="Testimonial 2"></button>
+            <button type="button" class="custom-dot-btn" data-t-dot="2" aria-label="Testimonial 3"></button>
+          </div>
+        </div>
+
+        <!-- SECTION 06 — STATISTICS (Exact reference counter values: 50+, 240+, 2000+, 20+) -->
+        <div class="stats-divider" id="statistics"></div>
+        <div class="row g-4" id="statsRow">
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-value-wrap">
+                <span class="counter-num" data-target="50">0</span>
+                <span class="stat-append">+</span>
+              </div>
+              <p class="stat-label">Business Year</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-value-wrap">
+                <span class="counter-num" data-target="240">0</span>
+                <span class="stat-append">+</span>
+              </div>
+              <p class="stat-label">Satisfied Clients</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-value-wrap">
+                <span class="counter-num" data-target="2000">0</span>
+                <span class="stat-append">+</span>
+              </div>
+              <p class="stat-label">Successful Cases</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-value-wrap">
+                <span class="counter-num" data-target="20">0</span>
+                <span class="stat-append">+</span>
+              </div>
+              <p class="stat-label">Professional Attorneys</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 07 — FAQ & SECTION 08 — CONSULTATION FORM
+    ======================================================================= -->
+    <section id="faq" class="faq-consultation-section">
+      <div class="container-porto">
+        <div class="row align-items-start g-5">
+          <!-- SECTION 07 — FAQ (7 Exact Questions) -->
+          <div class="col-lg-6 gsap-reveal">
+            <span class="section-eyebrow">ANY QUESTIONS?</span>
+            <h2 class="section-heading mb-4">Frequent Asked Questions</h2>
+
+            <div class="custom-accordion-style-1" id="FAQAccordion">
+              <!-- Question 1 -->
+              <div class="faq-card active">
+                <button type="button" class="faq-header-btn" aria-expanded="true" aria-controls="collapseFAQOne">
+                  1 - Why choose Porto Law?
+                </button>
+                <div class="faq-body-wrap" id="collapseFAQOne">
+                  <div class="faq-body-inner">
+                    <div class="faq-body-content">
+                      Cras a elit sit amet leo accumsan volutpat. Suspendisse hendrerit vehicula leo, vel efficitur
+                      felis ultrices non. Integer aliquet ullamcorper dolor, quis sollicitudin.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Question 2 -->
+              <div class="faq-card">
+                <button type="button" class="faq-header-btn" aria-expanded="false" aria-controls="collapseFAQTwo">
+                  2 - Why do I need an attorney?
+                </button>
+                <div class="faq-body-wrap" id="collapseFAQTwo">
+                  <div class="faq-body-inner">
+                    <div class="faq-body-content">
+                      Cras a elit sit amet leo accumsan volutpat. Suspendisse hendrerit vehicula leo, vel efficitur
+                      felis ultrices non. Integer aliquet ullamcorper dolor, quis sollicitudin.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Question 3 -->
+              <div class="faq-card">
+                <button type="button" class="faq-header-btn" aria-expanded="false" aria-controls="collapseFAQThree">
+                  3 - Cras a elit sit amet leo accumsan volutpa?
+                </button>
+                <div class="faq-body-wrap" id="collapseFAQThree">
+                  <div class="faq-body-inner">
+                    <div class="faq-body-content">
+                      Cras a elit sit amet leo accumsan volutpat. Suspendisse hendrerit vehicula leo, vel efficitur
+                      felis ultrices non. Integer aliquet ullamcorper dolor, quis sollicitudin.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Question 4 -->
+              <div class="faq-card">
+                <button type="button" class="faq-header-btn" aria-expanded="false" aria-controls="collapseFAQFour">
+                  4 - Integer aliquet ullamcorper dolor?
+                </button>
+                <div class="faq-body-wrap" id="collapseFAQFour">
+                  <div class="faq-body-inner">
+                    <div class="faq-body-content">
+                      Cras a elit sit amet leo accumsan volutpat. Suspendisse hendrerit vehicula leo, vel efficitur
+                      felis ultrices non. Integer aliquet ullamcorper dolor, quis sollicitudin.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Question 5 -->
+              <div class="faq-card">
+                <button type="button" class="faq-header-btn" aria-expanded="false" aria-controls="collapseFAQFive">
+                  5 - Efficitur felis ultrices non?
+                </button>
+                <div class="faq-body-wrap" id="collapseFAQFive">
+                  <div class="faq-body-inner">
+                    <div class="faq-body-content">
+                      Cras a elit sit amet leo accumsan volutpat. Suspendisse hendrerit vehicula leo, vel efficitur
+                      felis ultrices non. Integer aliquet ullamcorper dolor, quis sollicitudin.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Question 6 -->
+              <div class="faq-card">
+                <button type="button" class="faq-header-btn" aria-expanded="false" aria-controls="collapseFAQSix">
+                  6 - Efficitur sit a met non?
+                </button>
+                <div class="faq-body-wrap" id="collapseFAQSix">
+                  <div class="faq-body-inner">
+                    <div class="faq-body-content">
+                      Cras a elit sit amet leo accumsan volutpat. Suspendisse hendrerit vehicula leo, vel efficitur
+                      felis ultrices non. Integer aliquet ullamcorper dolor, quis sollicitudin.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Question 7 -->
+              <div class="faq-card">
+                <button type="button" class="faq-header-btn" aria-expanded="false" aria-controls="collapseFAQSeven">
+                  7 - Efficitur felis ultrices non dolor sit?
+                </button>
+                <div class="faq-body-wrap" id="collapseFAQSeven">
+                  <div class="faq-body-inner">
+                    <div class="faq-body-content">
+                      Cras a elit sit amet leo accumsan volutpat. Suspendisse hendrerit vehicula leo, vel efficitur
+                      felis ultrices non. Integer aliquet ullamcorper dolor, quis sollicitudin.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-1">
+              <a href="#contact" class="btn-porto-dark">CONTACT US</a>
+            </div>
+          </div>
+
+          <!-- SECTION 08 — CONSULTATION FORM -->
+          <div class="col-lg-5 offset-lg-1 gsap-reveal" id="request-consultation">
+            <div class="consultation-card">
+              <span class="section-eyebrow primary">LET'S TALK</span>
+              <h2 class="section-heading mb-4">Request Consultation</h2>
+
+              <div class="form-feedback" id="consultationFeedback" role="alert"></div>
+
+              <form id="consultationForm" class="custom-form-style-1" novalidate>
+                <div class="mb-3">
+                  <label for="consultName" class="form-label">Name *</label>
+                  <input type="text" id="consultName" name="name" class="form-control" placeholder="Name *" required />
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="consultEmail" class="form-label">E-mail *</label>
+                  <input type="email" id="consultEmail" name="email" class="form-control" placeholder="E-mail *"
+                    required />
+                  <div class="invalid-feedback">Please enter a valid e-mail address.</div>
+                </div>
+                <div class="mb-4">
+                  <label for="consultPhone" class="form-label">Phone *</label>
+                  <input type="tel" id="consultPhone" name="phone" class="form-control" placeholder="Phone *"
+                    required />
+                  <div class="invalid-feedback">Please enter your phone number.</div>
+                </div>
+                <button type="submit" class="btn-porto-primary w-100">REQUEST CONSULTATION</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 09 — LEGAL TEAM (6 exact profiles)
+    ======================================================================= -->
+    <section id="attorneys" class="legal-team-section">
+      <div class="container-porto">
+        <div class="text-center mb-5 gsap-reveal">
+          <span class="section-eyebrow">ATTORNEYS &amp; PARTNERS</span>
+          <h2 class="section-heading">Our Legal Team</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Profile 1: John Doe — CEO & FOUNDER -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="attorney-card">
+              <div class="attorney-photo-wrap">
+                <img
+                  src="https://images.pexels.com/photos/7841828/pexels-photo-7841828.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800"
+                  alt="John Doe - CEO & Founder" loading="lazy" />
+              </div>
+              <div class="attorney-body">
+                <h3 class="attorney-name">John Doe</h3>
+                <span class="attorney-role">CEO &amp; FOUNDER</span>
+                <p class="attorney-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat
+                  orci, ac auctor lacus tincidunt ut...</p>
+                <a href="#attorneys" class="custom-read-more-link" data-attorney-index="0">
+                  VIEW PROFILE
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Profile 2: Janice Doe — LEAD ATTORNEY -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="attorney-card">
+              <div class="attorney-photo-wrap">
+                <img
+                  src="https://images.pexels.com/photos/8111826/pexels-photo-8111826.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800"
+                  alt="Janice Doe - Lead Attorney" loading="lazy" />
+              </div>
+              <div class="attorney-body">
+                <h3 class="attorney-name">Janice Doe</h3>
+                <span class="attorney-role">LEAD ATTORNEY</span>
+                <p class="attorney-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat
+                  orci, ac auctor lacus tincidunt ut...</p>
+                <a href="#attorneys" class="custom-read-more-link" data-attorney-index="1">
+                  VIEW PROFILE
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Profile 3: Matt Doe — FAMILY LAW ATTORNEY -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="attorney-card">
+              <div class="attorney-photo-wrap">
+                <img
+                  src="https://images.pexels.com/photos/7841842/pexels-photo-7841842.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800"
+                  alt="Matt Doe - Family Law Attorney" loading="lazy" />
+              </div>
+              <div class="attorney-body">
+                <h3 class="attorney-name">Matt Doe</h3>
+                <span class="attorney-role">FAMILY LAW ATTORNEY</span>
+                <p class="attorney-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat
+                  orci, ac auctor lacus tincidunt ut...</p>
+                <a href="#attorneys" class="custom-read-more-link" data-attorney-index="2">
+                  VIEW PROFILE
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Profile 4: Ashley Doe — MANAGING ATTORNEY -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="attorney-card">
+              <div class="attorney-photo-wrap">
+                <img
+                  src="https://images.pexels.com/photos/8730364/pexels-photo-8730364.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800"
+                  alt="Ashley Doe - Managing Attorney" loading="lazy" />
+              </div>
+              <div class="attorney-body">
+                <h3 class="attorney-name">Ashley Doe</h3>
+                <span class="attorney-role">MANAGING ATTORNEY</span>
+                <p class="attorney-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat
+                  orci, ac auctor lacus tincidunt ut...</p>
+                <a href="#attorneys" class="custom-read-more-link" data-attorney-index="3">
+                  VIEW PROFILE
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Profile 5: Chuck Doe — ASSOCIATE ATTORNEY -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="attorney-card">
+              <div class="attorney-photo-wrap">
+                <img
+                  src="https://images.pexels.com/photos/8112142/pexels-photo-8112142.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800"
+                  alt="Chuck Doe - Associate Attorney" loading="lazy" />
+              </div>
+              <div class="attorney-body">
+                <h3 class="attorney-name">Chuck Doe</h3>
+                <span class="attorney-role">ASSOCIATE ATTORNEY</span>
+                <p class="attorney-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat
+                  orci, ac auctor lacus tincidunt ut...</p>
+                <a href="#attorneys" class="custom-read-more-link" data-attorney-index="4">
+                  VIEW PROFILE
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Profile 6: John Doe — CEO & FOUNDER (Exact duplicate matching reference!) -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="attorney-card">
+              <div class="attorney-photo-wrap">
+                <img
+                  src="https://images.pexels.com/photos/7841828/pexels-photo-7841828.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800"
+                  alt="John Doe - CEO & Founder" loading="lazy" />
+              </div>
+              <div class="attorney-body">
+                <h3 class="attorney-name">John Doe</h3>
+                <span class="attorney-role">CEO &amp; FOUNDER</span>
+                <p class="attorney-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra erat
+                  orci, ac auctor lacus tincidunt ut...</p>
+                <a href="#attorneys" class="custom-read-more-link" data-attorney-index="5">
+                  VIEW PROFILE
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="porto-divider" />
+
+    <!-- =======================================================================
+         SECTION 10 — RESOURCES & COMMITMENT
+    ======================================================================= -->
+    <section id="resources" class="resources-section">
+      <div class="container-porto">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 gsap-reveal">
+            <h2 class="section-heading mb-4"><em>Extensive Resources and Commitment</em></h2>
+            <p class="mb-4" style="font-size: 0.94rem;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+              imperdiet libero id nisi euismod, sed porta est consectetur. Vestibulum auctor felis eget orci semper
+              vestibulum. Pellentesque ultricies nibh gravida, accumsan libero.</p>
+
+            <div class="row g-2 mb-4">
+              <div class="col-sm-4">
+                <ul class="resources-checklist">
+                  <li><i class="fa-solid fa-check"></i> Pellentesque nibh</li>
+                  <li><i class="fa-solid fa-check"></i> Ultricies nibh pellen</li>
+                </ul>
+              </div>
+              <div class="col-sm-4">
+                <ul class="resources-checklist">
+                  <li><i class="fa-solid fa-check"></i> Ultricies nibh pellen</li>
+                  <li><i class="fa-solid fa-check"></i> Pellentesque nibh</li>
+                </ul>
+              </div>
+              <div class="col-sm-4">
+                <ul class="resources-checklist">
+                  <li><i class="fa-solid fa-check"></i> Ultricies nibh</li>
+                </ul>
+              </div>
+            </div>
+
+            <a href="#request-consultation" class="custom-read-more-link">
+              LEARN MORE
+              <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <polygon fill="currentColor"
+                  points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="col-lg-5 gsap-reveal">
+            <div class="resources-image-box">
+              <img
+                src="https://images.pexels.com/photos/6077296/pexels-photo-6077296.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                alt="Attorney reviewing legal case files in library" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 11 — GET LEGAL HELP (3 content blocks)
+    ======================================================================= -->
+    <section id="legal-help" class="get-legal-help-section">
+      <div class="container-porto">
+        <div class="row g-4">
+          <div class="col-md-4 gsap-reveal">
+            <article class="legal-help-card">
+              <div class="legal-help-card-bg"
+                style="background-image: url('https://images.pexels.com/photos/39241857/pexels-photo-39241857.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200');">
+              </div>
+              <div class="legal-help-card-overlay"></div>
+              <div class="legal-help-card-content">
+                <svg class="legal-help-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M27 7L7 17h40L27 7z" />
+                  <path d="M12 21v18M21 21v18M33 21v18M42 21v18" />
+                  <path d="M7 42h40M5 47h44" />
+                </svg>
+                <h4>Get Legal Help</h4>
+                <p>Lorem ipsum dolor sit a met, consectetur adipiscing elit.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 gsap-reveal">
+            <article class="legal-help-card">
+              <div class="legal-help-card-bg"
+                style="background-image: url('https://images.pexels.com/photos/12203877/pexels-photo-12203877.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200');">
+              </div>
+              <div class="legal-help-card-overlay"></div>
+              <div class="legal-help-card-content">
+                <svg class="legal-help-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M27 7L7 17h40L27 7z" />
+                  <path d="M12 21v18M21 21v18M33 21v18M42 21v18" />
+                  <path d="M7 42h40M5 47h44" />
+                </svg>
+                <h4>Get Legal Help</h4>
+                <p>Lorem ipsum dolor sit a met, consectetur adipiscing elit.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 gsap-reveal">
+            <article class="legal-help-card">
+              <div class="legal-help-card-bg"
+                style="background-image: url('https://images.pexels.com/photos/20185389/pexels-photo-20185389.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200');">
+              </div>
+              <div class="legal-help-card-overlay"></div>
+              <div class="legal-help-card-content">
+                <svg class="legal-help-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M27 7L7 17h40L27 7z" />
+                  <path d="M12 21v18M21 21v18M33 21v18M42 21v18" />
+                  <path d="M7 42h40M5 47h44" />
+                </svg>
+                <h4>Get Legal Help</h4>
+                <p>Lorem ipsum dolor sit a met, consectetur adipiscing elit.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 12 — CONTACT DETAILS / EXPERIENCED ATTORNEYS CTA
+    ======================================================================= -->
+    <section id="contact" class="experienced-cta-section"
+      style="background-image: url('https://images.pexels.com/photos/35291216/pexels-photo-35291216.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200');">
+      <div class="experienced-cta-overlay"></div>
+      <div class="container-porto experienced-cta-content">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5 gsap-reveal">
+            <ul class="cta-contact-list">
+              <li>
+                <span class="cta-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                <a href="tel:8001234657">(800) 123-4657</a>
+              </li>
+              <li>
+                <span class="cta-contact-icon"><i class="fa-regular fa-envelope"></i></span>
+                <a href="mailto:porto@portotheme.com">porto@portotheme.com</a>
+              </li>
+              <li>
+                <span class="cta-contact-icon"><i class="fa-regular fa-clock"></i></span>
+                <span>Mon - Fri 9am - 6pm</span>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-7 text-lg-end gsap-reveal">
+            <span class="section-eyebrow light">ARE YOU LOOKING FOR</span>
+            <h2 class="section-heading text-white mb-2">Experienced Attorneys?</h2>
+            <p class="mb-4" style="color: rgba(255, 255, 255, 0.8); font-size: 1rem;">Get a free initial consultation
+              right now.</p>
+            <a href="#request-consultation" class="btn-porto-primary">REQUEST CONSULTATION</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 13 — RECENT CASES (Exact 3 overlapping cards)
+    ======================================================================= -->
+    <section id="cases" class="recent-cases-section">
+      <div class="container-porto">
+        <div class="text-center mb-5 gsap-reveal">
+          <span class="section-eyebrow">RECENT CASES</span>
+          <h2 class="section-heading">Success Stories</h2>
+        </div>
+
+        <div class="row g-5 g-lg-4">
+          <!-- Case 1 -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="custom-card-style-2">
+              <div class="card-img-wrap">
+                <div class="card-img-inner">
+                  <img
+                    src="https://images.pexels.com/photos/7876038/pexels-photo-7876038.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                    alt="Family Law Success Case Example" loading="lazy" />
+                </div>
+              </div>
+              <div class="card-body">
+                <span class="case-category">Family Law</span>
+                <h3 class="case-title">Family Law Success Case Example</h3>
+                <a href="#cases" class="custom-read-more-link" data-case-index="0">
+                  VIEW DETAILS
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Case 2 -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="custom-card-style-2">
+              <div class="card-img-wrap">
+                <div class="card-img-inner">
+                  <img
+                    src="https://images.pexels.com/photos/8112180/pexels-photo-8112180.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                    alt="Business Law Success Case Example" loading="lazy" />
+                </div>
+              </div>
+              <div class="card-body">
+                <span class="case-category">Business Law</span>
+                <h3 class="case-title">Business Law Success Case Example</h3>
+                <a href="#cases" class="custom-read-more-link" data-case-index="1">
+                  VIEW DETAILS
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Case 3 -->
+          <div class="col-md-6 col-lg-4 gsap-reveal">
+            <article class="custom-card-style-2">
+              <div class="card-img-wrap">
+                <div class="card-img-inner">
+                  <img
+                    src="https://images.pexels.com/photos/7876048/pexels-photo-7876048.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                    alt="Family Law Success Case Example" loading="lazy" />
+                </div>
+              </div>
+              <div class="card-body">
+                <span class="case-category">Family Law</span>
+                <h3 class="case-title">Family Law Success Case Example</h3>
+                <a href="#cases" class="custom-read-more-link" data-case-index="2">
+                  VIEW DETAILS
+                  <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon fill="currentColor"
+                      points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 14 — QUOTE (Aristotle)
+    ======================================================================= -->
+    <section class="aristotle-quote-section">
+      <div class="container-porto gsap-reveal">
+        <span class="aristotle-quote-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote class="aristotle-quote-text">
+          &ldquo;Happiness is the meaning and the purpose of life, the whole aim and end of human existence.&rdquo;
+        </blockquote>
+        <p class="aristotle-author">Aristotle</p>
+        <p class="aristotle-role">(Greek Philosopher)</p>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 15 — BLOG (Exact 2 cards + VIEW BLOG button)
+    ======================================================================= -->
+    <section id="blog" class="blog-section">
+      <div class="container-porto">
+        <div class="text-center mb-5 gsap-reveal">
+          <span class="section-eyebrow">OUR BLOG</span>
+          <h2 class="section-heading">News &amp; Articles</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Blog Card 1 -->
+          <div class="col-lg-6 gsap-reveal">
+            <article class="blog-card">
+              <div class="blog-card-img">
+                <img
+                  src="https://images.pexels.com/photos/8112178/pexels-photo-8112178.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                  alt="Corporate legal guidance article" loading="lazy" />
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span>10 Jan 2026</span>
+                  <span class="blog-meta-sep">|</span>
+                  <span>3 Comments</span>
+                  <span class="blog-meta-sep">|</span>
+                  <span>John Doe</span>
+                </div>
+                <h3 class="blog-card-title">Lorem ipsum dolor sit amet, consectetur</h3>
+                <p class="blog-card-excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra lorem
+                  ipsum erat orci, ac auctor lacus tincidunt ut...</p>
+                <div>
+                  <a href="#blog" class="custom-read-more-link" data-blog-index="0">
+                    READ MORE
+                    <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <polygon fill="currentColor"
+                        points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Blog Card 2 -->
+          <div class="col-lg-6 gsap-reveal">
+            <article class="blog-card">
+              <div class="blog-card-img">
+                <img
+                  src="https://images.pexels.com/photos/8731037/pexels-photo-8731037.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                  alt="Law book and scales of justice" loading="lazy" />
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span>10 Jan 2026</span>
+                  <span class="blog-meta-sep">|</span>
+                  <span>3 Comments</span>
+                  <span class="blog-meta-sep">|</span>
+                  <span>John Doe</span>
+                </div>
+                <h3 class="blog-card-title">Lorem ipsum dolor sit amet, consectetur</h3>
+                <p class="blog-card-excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra lorem
+                  ipsum erat orci, ac auctor lacus tincidunt ut...</p>
+                <div>
+                  <a href="#blog" class="custom-read-more-link" data-blog-index="1">
+                    READ MORE
+                    <svg viewBox="0 0 15.698 8.706" width="17" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <polygon fill="currentColor"
+                        points="11.354,0 10.646,0.706 13.786,3.853 0,3.853 0,4.853 13.786,4.853 10.646,8 11.354,8.706 15.698,4.353" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="text-center mt-5 gsap-reveal">
+          <a href="#blog" class="btn-porto-dark" data-blog-index="0">VIEW BLOG</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =======================================================================
+       SECTION 16 — FOOTER (Exact 4 columns + copyright)
+  ======================================================================= -->
+  <footer id="footer">
+    <div class="footer-main">
+      <div class="container-porto">
+        <div class="row g-5">
+          <!-- Column 1: About Us -->
+          <div class="col-md-6 col-lg-3">
+            <h4 class="footer-heading">About Us</h4>
+            <p class="mb-3" style="color: #a4a9ae;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              viverra lorem ipsum erat orci, ac auctor lacus tincidunt ut.</p>
+            <a href="#top" class="porto-logo light" aria-label="Porto Law Firm">
+              <span class="porto-logo-text">
+                <span class="porto-logo-brand" style="font-size: 1.3rem;">PORTO</span>
+                <span class="porto-logo-sub">LAW FIRM</span>
+              </span>
+            </a>
+            <ul class="footer-social" aria-label="Footer social media">
+              <li><a href="#footer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+              <li><a href="#footer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+              <li><a href="#footer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Useful Links -->
+          <div class="col-md-6 col-lg-3">
+            <h4 class="footer-heading">Useful Links</h4>
+            <ul class="footer-links-list">
+              <li><a href="#resources"><i class="fa-solid fa-angle-right"></i> Features</a></li>
+              <li><a href="#faq"><i class="fa-solid fa-angle-right"></i> Pages</a></li>
+              <li><a href="#cases"><i class="fa-solid fa-angle-right"></i> Portfolio</a></li>
+              <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+              <li><a href="#contact"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Practice Areas -->
+          <div class="col-md-6 col-lg-3">
+            <h4 class="footer-heading">Practice Areas</h4>
+            <ul class="footer-links-list">
+              <li><a href="#practice-areas" data-practice-open="Family Law"><i class="fa-solid fa-angle-right"></i>
+                  Family Law</a></li>
+              <li><a href="#practice-areas" data-practice-open="Capital Law"><i class="fa-solid fa-angle-right"></i>
+                  Capital Law</a></li>
+              <li><a href="#practice-areas" data-practice-open="Business Law"><i class="fa-solid fa-angle-right"></i>
+                  Business Law</a></li>
+              <li><a href="#practice-areas" data-practice-open="Accident &amp; Injury Law"><i
+                    class="fa-solid fa-angle-right"></i> Accident &amp; Injury Law</a></li>
+              <li><a href="#practice-areas" data-practice-open="Health Law"><i class="fa-solid fa-angle-right"></i>
+                  Health Law</a></li>
+              <li><a href="#practice-areas" class="view-all-link">VIEW ALL <i
+                    class="fa-solid fa-arrow-right ms-1"></i></a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Contact Us -->
+          <div class="col-md-6 col-lg-3">
+            <h4 class="footer-heading">Contact Us</h4>
+            <ul class="footer-contact-list">
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:8001234567">(800) 123-4567</a>
+              </li>
+              <li>
+                <i class="fa-regular fa-envelope"></i>
+                <a href="mailto:porto@portotheme.com">porto@portotheme.com</a>
+              </li>
+              <li>
+                <i class="fa-regular fa-clock"></i>
+                <span>Mon - Fri 9am - 6pm</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-copyright">
+      <div class="container-porto">
+        <p class="mb-0">Porto Law &copy; 2026. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button type="button" class="scroll-to-top" id="scrollToTopBtn" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Reusable Bootstrap Detail Modal (Practice Areas, Attorneys, Case Studies, Blog Posts) -->
+  <div class="modal fade porto-modal" id="detailModal" tabindex="-1" aria-labelledby="detailModalTitle"
+    aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span class="section-eyebrow primary mb-1" id="detailModalEyebrow">DETAILS</span>
+            <h5 class="modal-title font-serif fw-bold fs-3" id="detailModalTitle">Title</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="detailModalBody"></div>
+        <div class="modal-footer justify-content-between">
+          <button type="button" class="btn-porto-dark" data-bs-dismiss="modal">Close</button>
+          <a href="#request-consultation" class="btn-porto-primary" data-bs-dismiss="modal">REQUEST CONSULTATION</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+
+  <!-- GSAP 3.12.5 + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+    crossorigin="anonymous"></script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* -----------------------------------------------------------------------
+         DATA STORE FOR INTERACTIVE MODALS & LIVE SEARCH
+      ----------------------------------------------------------------------- */
+      const practiceAreasData = {
+        'Family Law': {
+          summary: 'Dedicated counsel guiding families through complex divorce proceedings, custody agreements, spousal support, and estate protections with discretion and resolve.',
+          points: [
+            'Divorce mediation & contested litigation',
+            'Child custody & parenting plans',
+            'Prenuptial & postnuptial agreements',
+            'Property & asset division'
+          ]
+        },
+        'Capital Law': {
+          summary: 'Strategic legal structuring for capital markets, institutional financing, private equity transactions, securities compliance, and cross-border investments.',
+          points: [
+            'Private equity & venture financings',
+            'Debt restructuring & capital raising',
+            'Regulatory & securities compliance',
+            'Joint ventures & investor governance'
+          ]
+        },
+        'Business Law': {
+          summary: 'Comprehensive corporate representation advising closely held companies and Fortune 500 enterprises across contracts, M&A, commercial disputes, and governance.',
+          points: [
+            'Mergers, acquisitions & divestitures',
+            'Commercial contract negotiation',
+            'Corporate governance & entity formation',
+            'Shareholder & partnership disputes'
+          ]
+        },
+        'Accident & Injury Law': {
+          summary: 'Relentless courtroom advocacy pursuing full compensation for victims of serious commercial accidents, negligence, catastrophic injury, and wrongful death.',
+          points: [
+            'Commercial & motor vehicle collisions',
+            'Workplace & construction injuries',
+            'Premises liability litigation',
+            'Catastrophic injury & settlements'
+          ]
+        },
+        'Health Law': {
+          summary: 'Focused regulatory and transactional representation for hospitals, physician groups, biotech firms, insurers, and healthcare executives nationwide.',
+          points: [
+            'Healthcare regulatory compliance',
+            'Medical group mergers & licensing',
+            'HIPAA privacy & cyber governance',
+            'Hospital reimbursement disputes'
+          ]
+        }
+      };
+
+      const attorneysData = [
+        {
+          name: 'John Doe',
+          role: 'CEO & FOUNDER',
+          img: 'https://images.pexels.com/photos/7841828/pexels-photo-7841828.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+          bio: 'With more than 30 years of courtroom and boardroom experience in Los Angeles, John Doe founded Porto Law Firm to serve businesses and families with disciplined, partner-led representation.',
+          bar: 'California State Bar, U.S. Court of Appeals (9th Circuit)',
+          email: 'porto@portotheme.com'
+        },
+        {
+          name: 'Janice Doe',
+          role: 'LEAD ATTORNEY',
+          img: 'https://images.pexels.com/photos/8111826/pexels-photo-8111826.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+          bio: 'Janice Doe directs complex commercial litigation and regulatory defense teams. She is recognized for securing favorable verdicts in high-stakes business and capital disputes.',
+          bar: 'California State Bar, U.S. District Court (Central District)',
+          email: 'porto@portotheme.com'
+        },
+        {
+          name: 'Matt Doe',
+          role: 'FAMILY LAW ATTORNEY',
+          img: 'https://images.pexels.com/photos/7841842/pexels-photo-7841842.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+          bio: 'Matt Doe focuses exclusively on high-asset family law matters, providing composed, strategic guidance in custody, marital dissolution, and estate disputes.',
+          bar: 'California State Bar — Family Law Section',
+          email: 'porto@portotheme.com'
+        },
+        {
+          name: 'Ashley Doe',
+          role: 'MANAGING ATTORNEY',
+          img: 'https://images.pexels.com/photos/8730364/pexels-photo-8730364.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+          bio: 'Ashley Doe oversees firm operations and healthcare regulatory matters, counseling hospital systems and emerging medical practices through complex compliance frameworks.',
+          bar: 'California State Bar, American Health Law Association',
+          email: 'porto@portotheme.com'
+        },
+        {
+          name: 'Chuck Doe',
+          role: 'ASSOCIATE ATTORNEY',
+          img: 'https://images.pexels.com/photos/8112142/pexels-photo-8112142.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+          bio: 'Chuck Doe supports corporate transactions, appellate research, and accident litigation with meticulous case preparation and dedicated client communication.',
+          bar: 'California State Bar',
+          email: 'porto@portotheme.com'
+        },
+        {
+          name: 'John Doe',
+          role: 'CEO & FOUNDER',
+          img: 'https://images.pexels.com/photos/7841828/pexels-photo-7841828.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+          bio: 'With more than 30 years of courtroom and boardroom experience in Los Angeles, John Doe founded Porto Law Firm to serve businesses and families with disciplined, partner-led representation.',
+          bar: 'California State Bar, U.S. Court of Appeals (9th Circuit)',
+          email: 'porto@portotheme.com'
+        }
+      ];
+
+      const casesData = [
+        {
+          category: 'Family Law',
+          title: 'Family Law Success Case Example',
+          img: 'https://images.pexels.com/photos/7876038/pexels-photo-7876038.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+          summary: 'Successfully negotiated a confidential multi-property marital settlement and balanced parenting plan on behalf of our client, avoiding protracted trial disruption while safeguarding long-term family assets.',
+          outcome: 'Resolved via mediation with full custodial equity preserved.'
+        },
+        {
+          category: 'Business Law',
+          title: 'Business Law Success Case Example',
+          img: 'https://images.pexels.com/photos/8112180/pexels-photo-8112180.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+          summary: 'Represented a regional manufacturing corporation during a complex commercial breach-of-contract action and simultaneous supply-chain acquisition across three states.',
+          outcome: 'Secured full injunctive relief and successful transaction close.'
+        },
+        {
+          category: 'Family Law',
+          title: 'Family Law Success Case Example',
+          img: 'https://images.pexels.com/photos/7876048/pexels-photo-7876048.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+          summary: 'Advised a multi-generational estate in contested trust administration and family business succession planning, protecting both fiduciary compliance and family continuity.',
+          outcome: 'Unanimous court approval of succession decree.'
+        }
+      ];
+
+      const blogPostsData = [
+        {
+          date: '10 Jan 2026',
+          comments: '3 Comments',
+          author: 'John Doe',
+          title: 'Lorem ipsum dolor sit amet, consectetur',
+          img: 'https://images.pexels.com/photos/8112178/pexels-photo-8112178.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+          body: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed imperdiet libero id nisi euismod, sed porta est consectetur. Vestibulum auctor felis eget orci semper vestibulum. Pellentesque ultricies nibh gravida, accumsan libero luctus, molestie nunc. In nibh ipsum, blandit id faucibus ac, finibus vitae dui. Aenean et sodales mi, at malesuada dolor.'
+        },
+        {
+          date: '10 Jan 2026',
+          comments: '3 Comments',
+          author: 'John Doe',
+          title: 'Lorem ipsum dolor sit amet, consectetur',
+          img: 'https://images.pexels.com/photos/8731037/pexels-photo-8731037.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200',
+          body: 'Cras a elit sit amet leo accumsan volutpat. Suspendisse hendrerit vehicula leo, vel efficitur felis ultrices non. Integer aliquet ullamcorper dolor, quis sollicitudin. Vestibulum auctor felis eget orci semper vestibulum. Pellentesque ultricies nibh gravida, accumsan libero luctus, molestie nunc.'
+        }
+      ];
+
+      /* -----------------------------------------------------------------------
+         1. STICKY HEADER & SCROLL TO TOP & ACTIVE NAV SPY
+      ----------------------------------------------------------------------- */
+      const header = document.getElementById('header');
+      const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+      const navLinks = document.querySelectorAll('.header-nav-list > li > a[href^="#"]');
+      const sections = document.querySelectorAll('main section[id]');
+
+      function handleScroll() {
+        const scrollY = window.scrollY;
+        const headerTopHeight = header.querySelector('.header-top').offsetHeight || 48;
+        if (scrollY > headerTopHeight) {
+          header.classList.add('is-sticky');
+        } else {
+          header.classList.remove('is-sticky');
+        }
+
+        if (scrollY > 320) {
+          scrollToTopBtn.classList.add('visible');
+        } else {
+          scrollToTopBtn.classList.remove('visible');
+        }
+
+        let currentId = 'hero';
+        sections.forEach((sec) => {
+          const rectTop = sec.offsetTop - 160;
+          if (scrollY >= rectTop) {
+            currentId = sec.getAttribute('id');
+          }
+        });
+        navLinks.forEach((link) => {
+          const href = link.getAttribute('href').replace('#', '');
+          link.classList.toggle('active', href === currentId || (href === 'about' && currentId === 'resources'));
+        });
+      }
+      window.addEventListener('scroll', handleScroll, {passive: true});
+      handleScroll();
+
+      scrollToTopBtn.addEventListener('click', () => {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+      });
+
+      /* -----------------------------------------------------------------------
+         2. MOBILE MENU & DROPDOWN INTERACTION
+      ----------------------------------------------------------------------- */
+      const practiceDropdown = document.getElementById('practiceDropdown');
+      const practiceDropdownToggle = document.getElementById('practiceDropdownToggle');
+      if (practiceDropdownToggle) {
+        practiceDropdownToggle.addEventListener('click', (e) => {
+          if (window.matchMedia('(hover: none)').matches) {
+            e.preventDefault();
+            const isOpen = practiceDropdown.classList.toggle('open');
+            practiceDropdownToggle.setAttribute('aria-expanded', String(isOpen));
+          }
+        });
+        document.addEventListener('click', (e) => {
+          if (!practiceDropdown.contains(e.target)) {
+            practiceDropdown.classList.remove('open');
+            practiceDropdownToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+      const mobileNavDrawer = document.getElementById('mobileNavDrawer');
+      const mobilePracticeToggle = document.getElementById('mobilePracticeToggle');
+      const mobilePracticeSubmenu = document.getElementById('mobilePracticeSubmenu');
+
+      mobileMenuToggle.addEventListener('click', () => {
+        const isOpen = mobileNavDrawer.classList.toggle('open');
+        mobileMenuToggle.setAttribute('aria-expanded', String(isOpen));
+        mobileMenuToggle.innerHTML = isOpen
+          ? '<i class="fa-solid fa-xmark"></i>'
+          : '<i class="fa-solid fa-bars"></i>';
+      });
+
+      mobilePracticeToggle.addEventListener('click', () => {
+        const isOpen = mobilePracticeSubmenu.classList.toggle('open');
+        mobilePracticeToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mobileNavDrawer.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileNavDrawer.classList.remove('open');
+          mobileMenuToggle.setAttribute('aria-expanded', 'false');
+          mobileMenuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        });
+      });
+
+      /* -----------------------------------------------------------------------
+         3. HEADER LIVE SEARCH BOX
+      ----------------------------------------------------------------------- */
+      const searchToggleBtn = document.getElementById('searchToggleBtn');
+      const headerSearchBox = document.getElementById('headerSearchBox');
+      const headerSearchInput = document.getElementById('headerSearchInput');
+      const headerSearchForm = document.getElementById('headerSearchForm');
+      const searchResultsList = document.getElementById('searchResultsList');
+
+      const searchIndex = [
+        ...Object.keys(practiceAreasData).map((k) => ({title: k, type: 'Practice Area', target: '#practice-areas', openPractice: k})),
+        ...attorneysData.slice(0, 5).map((a, idx) => ({title: `${a.name} — ${a.role}`, type: 'Attorney', target: '#attorneys', attorneyIdx: idx})),
+        {title: 'Frequent Asked Questions', type: 'Section', target: '#faq'},
+        {title: 'Request Consultation', type: 'Form', target: '#request-consultation'},
+        {title: 'Success Stories — Recent Cases', type: 'Case Study', target: '#cases'},
+        {title: 'News & Articles — Blog', type: 'Blog', target: '#blog'}
+      ];
+
+      searchToggleBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = headerSearchBox.classList.toggle('open');
+        searchToggleBtn.setAttribute('aria-expanded', String(isOpen));
+        if (isOpen) {
+          setTimeout(() => headerSearchInput.focus(), 100);
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!headerSearchBox.contains(e.target) && e.target !== searchToggleBtn) {
+          headerSearchBox.classList.remove('open');
+          searchToggleBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      function renderSearchResults(query) {
+        const trimmed = query.trim().toLowerCase();
+        if (!trimmed) {
+          searchResultsList.innerHTML = '';
+          searchResultsList.classList.remove('has-results');
+          return;
+        }
+        const matches = searchIndex.filter((item) =>
+          item.title.toLowerCase().includes(trimmed) || item.type.toLowerCase().includes(trimmed)
+        );
+        if (!matches.length) {
+          searchResultsList.innerHTML = '<div class="search-result-item text-muted">No matching results found.</div>';
+          searchResultsList.classList.add('has-results');
+          return;
+        }
+        searchResultsList.innerHTML = matches.map((item, idx) => (
+          `<a href="${item.target}" class="search-result-item" data-search-idx="${idx}">
+            <small>${item.type}</small>
+            ${item.title}
+          </a>`
+        )).join('');
+        searchResultsList.classList.add('has-results');
+
+        searchResultsList.querySelectorAll('.search-result-item').forEach((el, i) => {
+          el.addEventListener('click', () => {
+            headerSearchBox.classList.remove('open');
+            const m = matches[i];
+            if (m.openPractice) openPracticeModal(m.openPractice);
+            if (typeof m.attorneyIdx === 'number') openAttorneyModal(m.attorneyIdx);
+          });
+        });
+      }
+
+      headerSearchInput.addEventListener('input', (e) => renderSearchResults(e.target.value));
+      headerSearchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        renderSearchResults(headerSearchInput.value);
+      });
+
+      /* -----------------------------------------------------------------------
+         4. HERO SLIDER (2 Slides, Auto-advance 7s, Pause on Hover, Keyboard/Arrows)
+      ----------------------------------------------------------------------- */
+      const heroSlides = document.querySelectorAll('.hero-slide');
+      const heroDots = document.querySelectorAll('.hero-dot');
+      const heroPrev = document.getElementById('heroPrev');
+      const heroNext = document.getElementById('heroNext');
+      const heroSection = document.getElementById('hero');
+      let currentHeroIndex = 0;
+      let heroTimer = null;
+
+      function goToHeroSlide(index) {
+        currentHeroIndex = (index + heroSlides.length) % heroSlides.length;
+        heroSlides.forEach((s, i) => s.classList.toggle('active', i === currentHeroIndex));
+        heroDots.forEach((d, i) => d.classList.toggle('active', i === currentHeroIndex));
+      }
+
+      function startHeroAuto() {
+        stopHeroAuto();
+        heroTimer = setInterval(() => goToHeroSlide(currentHeroIndex + 1), 7000);
+      }
+
+      function stopHeroAuto() {
+        if (heroTimer) clearInterval(heroTimer);
+      }
+
+      heroPrev.addEventListener('click', () => {goToHeroSlide(currentHeroIndex - 1); startHeroAuto();});
+      heroNext.addEventListener('click', () => {goToHeroSlide(currentHeroIndex + 1); startHeroAuto();});
+      heroDots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          goToHeroSlide(Number(dot.dataset.gotoSlide));
+          startHeroAuto();
+        });
+      });
+
+      heroSection.addEventListener('mouseenter', stopHeroAuto);
+      heroSection.addEventListener('mouseleave', startHeroAuto);
+      startHeroAuto();
+
+      /* -----------------------------------------------------------------------
+         5. PRACTICE AREAS CAROUSEL (Responsive cards, swipe, dots, auto-advance)
+      ----------------------------------------------------------------------- */
+      const practiceTrack = document.getElementById('practiceAreasTrack');
+      const practiceCarousel = practiceTrack.parentElement;
+      const practiceSlides = Array.from(practiceTrack.querySelectorAll('.practice-slide'));
+      const practiceDots = document.getElementById('practiceAreasDots');
+      let practiceCurrentIndex = 0;
+      let practiceTimer = null;
+      let practiceResizeTimer = null;
+
+      function getPracticeStep() {
+        if (practiceSlides.length < 2) return practiceTrack.clientWidth;
+        return practiceSlides[1].getBoundingClientRect().left - practiceSlides[0].getBoundingClientRect().left;
+      }
+
+      function getPracticeMaxIndex() {
+        const width = window.innerWidth;
+        const visibleCount = width >= 1440 ? 5 : width >= 1200 ? 4 : width >= 992 ? 3 : width >= 768 ? 2 : 1;
+        return Math.max(0, practiceSlides.length - visibleCount);
+      }
+
+      function updatePracticeDots() {
+        const maxIndex = getPracticeMaxIndex();
+        const step = getPracticeStep();
+        practiceCurrentIndex = step
+          ? Math.min(maxIndex, Math.max(0, Math.round(practiceTrack.scrollLeft / step)))
+          : 0;
+        practiceDots.querySelectorAll('.practice-carousel-dot').forEach((dot, index) => {
+          const isCurrent = index === practiceCurrentIndex;
+          dot.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+        });
+      }
+
+      function buildPracticeDots() {
+        const dotCount = getPracticeMaxIndex() + 1;
+        practiceDots.replaceChildren();
+        for (let index = 0; index < dotCount; index += 1) {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'practice-carousel-dot';
+          dot.setAttribute('aria-label', `Go to practice area slide ${index + 1}`);
+          dot.addEventListener('click', () => {
+            const targetIndex = Math.min(index, getPracticeMaxIndex());
+            const step = getPracticeStep();
+            practiceTrack.scrollTo({left: targetIndex * step, behavior: 'smooth'});
+          });
+          practiceDots.appendChild(dot);
+        }
+        updatePracticeDots();
+      }
+
+      function advancePracticeCarousel() {
+        const maxIndex = getPracticeMaxIndex();
+        if (!maxIndex) return;
+        const nextIndex = practiceCurrentIndex >= maxIndex ? 0 : practiceCurrentIndex + 1;
+        const step = getPracticeStep();
+        practiceTrack.scrollTo({left: nextIndex * step, behavior: 'smooth'});
+      }
+
+      function startPracticeAuto() {
+        stopPracticeAuto();
+        if (
+          !document.hidden &&
+          !practiceCarousel.matches(':hover') &&
+          !practiceCarousel.contains(document.activeElement) &&
+          !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        ) {
+          practiceTimer = setInterval(advancePracticeCarousel, 7000);
+        }
+      }
+
+      function stopPracticeAuto() {
+        if (practiceTimer) clearInterval(practiceTimer);
+      }
+
+      practiceSlides.forEach((slide, index) => {
+        slide.setAttribute('aria-label', `${index + 1} of ${practiceSlides.length}`);
+      });
+      practiceTrack.addEventListener('scroll', updatePracticeDots, {passive: true});
+      practiceCarousel.addEventListener('mouseenter', stopPracticeAuto);
+      practiceCarousel.addEventListener('mouseleave', startPracticeAuto);
+      practiceCarousel.addEventListener('focusin', stopPracticeAuto);
+      practiceCarousel.addEventListener('focusout', (event) => {
+        if (!practiceCarousel.contains(event.relatedTarget)) startPracticeAuto();
+      });
+      practiceTrack.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+          event.preventDefault();
+          const maxIndex = getPracticeMaxIndex();
+          if (maxIndex) {
+            const direction = event.key === 'ArrowRight' ? 1 : -1;
+            const nextIndex = Math.min(maxIndex, Math.max(0, practiceCurrentIndex + direction));
+            practiceTrack.scrollTo({left: nextIndex * getPracticeStep(), behavior: 'smooth'});
+          }
+        }
+      });
+      window.addEventListener('resize', () => {
+        clearTimeout(practiceResizeTimer);
+        practiceResizeTimer = setTimeout(buildPracticeDots, 120);
+      });
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) stopPracticeAuto();
+        else startPracticeAuto();
+      });
+      buildPracticeDots();
+      startPracticeAuto();
+
+      /* -----------------------------------------------------------------------
+         6. TESTIMONIAL CAROUSEL (3 entries + dots + swipe)
+      ----------------------------------------------------------------------- */
+      const testimonialSlides = document.querySelectorAll('.testimonial-slide');
+      const testimonialDots = document.querySelectorAll('[data-t-dot]');
+      let currentTIndex = 0;
+
+      function goToTestimonial(idx) {
+        currentTIndex = (idx + testimonialSlides.length) % testimonialSlides.length;
+        testimonialSlides.forEach((s, i) => s.classList.toggle('active', i === currentTIndex));
+        testimonialDots.forEach((d, i) => d.classList.toggle('active', i === currentTIndex));
+      }
+
+      testimonialDots.forEach((dot) => {
+        dot.addEventListener('click', () => goToTestimonial(Number(dot.dataset.tDot)));
+      });
+
+      /* -----------------------------------------------------------------------
+         7. STATISTICS COUNTER ANIMATION (50+, 240+, 2000+, 20+)
+      ----------------------------------------------------------------------- */
+      const counters = document.querySelectorAll('.counter-num');
+      let countersAnimated = false;
+
+      function runCounters() {
+        if (countersAnimated) return;
+        countersAnimated = true;
+        counters.forEach((counter) => {
+          const target = Number(counter.dataset.target);
+          const duration = 1800;
+          const startTime = performance.now();
+
+          function update(now) {
+            const elapsed = now - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            // Smooth ease-out cubic matching Porto appear counter
+            const eased = 1 - Math.pow(1 - progress, 3);
+            counter.textContent = Math.round(eased * target).toString();
+            if (progress < 1) {
+              requestAnimationFrame(update);
+            } else {
+              counter.textContent = target.toString();
+            }
+          }
+          requestAnimationFrame(update);
+        });
+      }
+
+      const statsRow = document.getElementById('statsRow');
+      if ('IntersectionObserver' in window) {
+        const statsObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              runCounters();
+              statsObserver.disconnect();
+            }
+          });
+        }, {threshold: 0.25});
+        statsObserver.observe(statsRow);
+      } else {
+        runCounters();
+      }
+
+      /* -----------------------------------------------------------------------
+         8. FAQ ACCORDION (7 Exact Items, Smooth Height Transition)
+      ----------------------------------------------------------------------- */
+      const faqCards = document.querySelectorAll('#FAQAccordion .faq-card');
+      faqCards.forEach((card) => {
+        const btn = card.querySelector('.faq-header-btn');
+        btn.addEventListener('click', () => {
+          const alreadyActive = card.classList.contains('active');
+          faqCards.forEach((other) => {
+            other.classList.remove('active');
+            other.querySelector('.faq-header-btn').setAttribute('aria-expanded', 'false');
+          });
+          if (!alreadyActive) {
+            card.classList.add('active');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* -----------------------------------------------------------------------
+         9. CONSULTATION FORM VALIDATION & SUCCESS FEEDBACK
+      ----------------------------------------------------------------------- */
+      const consultationForm = document.getElementById('consultationForm');
+      const consultationFeedback = document.getElementById('consultationFeedback');
+
+      consultationForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameInput = document.getElementById('consultName');
+        const emailInput = document.getElementById('consultEmail');
+        const phoneInput = document.getElementById('consultPhone');
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        let valid = true;
+
+        if (nameInput.value.trim().length < 2) {
+          nameInput.classList.add('is-invalid');
+          valid = false;
+        } else {
+          nameInput.classList.remove('is-invalid');
+        }
+
+        if (!emailPattern.test(emailInput.value.trim())) {
+          emailInput.classList.add('is-invalid');
+          valid = false;
+        } else {
+          emailInput.classList.remove('is-invalid');
+        }
+
+        if (phoneInput.value.trim().replace(/\D/g, '').length < 7) {
+          phoneInput.classList.add('is-invalid');
+          valid = false;
+        } else {
+          phoneInput.classList.remove('is-invalid');
+        }
+
+        if (!valid) {
+          consultationFeedback.className = 'form-feedback error';
+          consultationFeedback.innerHTML = '<strong>Error!</strong> Please complete all required fields correctly.';
+          return;
+        }
+
+        const submitBtn = consultationForm.querySelector('button[type="submit"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'SENDING...';
+
+        setTimeout(() => {
+          consultationFeedback.className = 'form-feedback success';
+          consultationFeedback.innerHTML = '<strong>Success!</strong> Your request has been sent to us.';
+          consultationForm.reset();
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }, 450);
+      });
+
+      /* -----------------------------------------------------------------------
+         10. DETAIL MODALS (Practice Areas, Attorneys, Case Studies, Blog)
+      ----------------------------------------------------------------------- */
+      const detailModalEl = document.getElementById('detailModal');
+      const detailModal = new bootstrap.Modal(detailModalEl);
+      const modalEyebrow = document.getElementById('detailModalEyebrow');
+      const modalTitle = document.getElementById('detailModalTitle');
+      const modalBody = document.getElementById('detailModalBody');
+
+      function openPracticeModal(areaName) {
+        const cleanName = areaName.replace('&amp;', '&');
+        const info = practiceAreasData[cleanName];
+        if (!info) return;
+        modalEyebrow.textContent = 'PRACTICE AREA';
+        modalTitle.textContent = cleanName;
+        modalBody.innerHTML = `
+          <p class="mb-3" style="font-size:0.95rem;color:#555;">${info.summary}</p>
+          <h6 class="font-serif fw-bold mb-2">Key Representation Areas</h6>
+          <ul class="resources-checklist mb-0">
+            ${info.points.map((pt) => `<li><i class="fa-solid fa-check"></i> ${pt}</li>`).join('')}
+          </ul>
+        `;
+        detailModal.show();
+      }
+
+      function openAttorneyModal(index) {
+        const attorney = attorneysData[index];
+        if (!attorney) return;
+        modalEyebrow.textContent = attorney.role;
+        modalTitle.textContent = attorney.name;
+        modalBody.innerHTML = `
+          <div class="row g-4 align-items-center">
+            <div class="col-md-5">
+              <img src="${attorney.img}" alt="${attorney.name}" style="width:100%;aspect-ratio:3/3.6;object-fit:cover;object-position:top center;" />
+            </div>
+            <div class="col-md-7">
+              <p style="font-size:0.94rem;color:#555;">${attorney.bio}</p>
+              <p class="mb-1"><strong>Admissions:</strong> ${attorney.bar}</p>
+              <p class="mb-0"><strong>Direct Contact:</strong> <a href="mailto:${attorney.email}" class="text-color-primary">${attorney.email}</a></p>
+            </div>
+          </div>
+        `;
+        detailModal.show();
+      }
+
+      function openCaseModal(index) {
+        const c = casesData[index];
+        if (!c) return;
+        modalEyebrow.textContent = c.category;
+        modalTitle.textContent = c.title;
+        modalBody.innerHTML = `
+          <img src="${c.img}" alt="${c.title}" class="mb-3 w-100" style="aspect-ratio:16/9;object-fit:cover;" />
+          <p style="font-size:0.94rem;color:#555;">${c.summary}</p>
+          <div class="p-3 bg-color-grey" style="border-left:3px solid #ad9263;">
+            <strong class="text-color-dark">Outcome:</strong> ${c.outcome}
+          </div>
+        `;
+        detailModal.show();
+      }
+
+      function openBlogModal(index) {
+        const post = blogPostsData[index];
+        if (!post) return;
+        modalEyebrow.textContent = `${post.date}  |  ${post.comments}  |  ${post.author}`;
+        modalTitle.textContent = post.title;
+        modalBody.innerHTML = `
+          <img src="${post.img}" alt="${post.title}" class="mb-3 w-100" style="aspect-ratio:16/9;object-fit:cover;" />
+          <p style="font-size:0.95rem;color:#555;line-height:1.85;">${post.body}</p>
+        `;
+        detailModal.show();
+      }
+
+      document.querySelectorAll('[data-practice-open]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          openPracticeModal(el.dataset.practiceOpen);
+        });
+      });
+
+      document.querySelectorAll('[data-attorney-index]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          openAttorneyModal(Number(el.dataset.attorneyIndex));
+        });
+      });
+
+      document.querySelectorAll('[data-case-index]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          openCaseModal(Number(el.dataset.caseIndex));
+        });
+      });
+
+      document.querySelectorAll('[data-blog-index]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          openBlogModal(Number(el.dataset.blogIndex));
+        });
+      });
+
+      /* -----------------------------------------------------------------------
+         11. GSAP SCROLL-TRIGGERED ANIMATIONS (Safe, never hides visible items)
+      ----------------------------------------------------------------------- */
+      const revealEls = Array.from(document.querySelectorAll('.gsap-reveal'));
+      if ('IntersectionObserver' in window && revealEls.length) {
+        document.documentElement.classList.add('js-gsap-ready');
+        const viewportH = window.innerHeight || document.documentElement.clientHeight;
+        revealEls.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top > viewportH * 0.96) {
+            el.classList.add('is-pending');
+          }
+        });
+
+        const revealObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const target = entry.target;
+              if (target.classList.contains('is-pending')) {
+                target.classList.remove('is-pending');
+                if (window.gsap) {
+                  gsap.fromTo(
+                    target,
+                    {opacity: 0, y: 20},
+                    {opacity: 1, y: 0, duration: 0.6, ease: 'power2.out', clearProps: 'transform,opacity'}
+                  );
+                }
+              }
+              obs.unobserve(target);
+            }
+          });
+        }, {threshold: 0.08, rootMargin: '0px 0px -24px 0px'});
+
+        revealEls.forEach((el) => revealObserver.observe(el));
+      }
+    })();
+  </script>
+</body>
+
+</html>
